@@ -1,24 +1,12 @@
 {
-  "exportedAt": "2026-08-25T15:08:28.7328085Z",
-  "totalActiveMods": 119,
+  "exportedAt": "2026-12-08T15:05:42.5718235Z",
+  "totalActiveMods": 78,
   "mods": [
     {
       "author": "Captolamia",
       "name": "[CAP] Rimworld Interactive Chat Service",
       "steamId": "3603078790",
-      "version": null
-    },
-    {
-      "author": "Orion",
-      "name": "[CAT] Show Hair With Hats or Hide All Hats",
-      "steamId": "2879080074",
-      "version": null
-    },
-    {
-      "author": "Danimineiro",
-      "name": "[DN] Bundle Of Traits",
-      "steamId": "2600986277",
-      "version": "4.0.6"
+      "version": "1.58.0"
     },
     {
       "author": "Nals",
@@ -27,39 +15,21 @@
       "version": null
     },
     {
-      "author": "Oganesson",
-      "name": "[Og] Recruit Guest",
-      "steamId": "3719628649",
-      "version": null
-    },
-    {
-      "author": "seobongzu",
-      "name": "[sbz] Neat Storage",
-      "steamId": "3416243474",
-      "version": null
-    },
-    {
-      "author": "Andreas Pardeike",
-      "name": "Achtung!",
-      "steamId": "730936602",
-      "version": "4.1.14"
-    },
-    {
       "author": "Soul, Phaneron, Bradson",
       "name": "Adaptive Storage Framework",
       "steamId": "3033901359",
       "version": null
     },
     {
-      "author": "Alias, Gewen, Swenzi",
-      "name": "Additional Traits (Heroes + Gods Optional)",
-      "steamId": "1621571024",
-      "version": "4.1.0"
+      "author": "金兔子拉面",
+      "name": "AFU女士发型_Women's hairstyles",
+      "steamId": "2020779666",
+      "version": null
     },
     {
-      "author": "UnlimitedHugs",
-      "name": "Allow Tool",
-      "steamId": "761421485",
+      "author": "金兔子拉面",
+      "name": "AFU男士发型_Men's hairstyles",
+      "steamId": "2072106893",
       "version": null
     },
     {
@@ -69,21 +39,21 @@
       "version": null
     },
     {
-      "author": "Allie,  Erin,  Major Quadrangle,  Matsay,  Sarg",
-      "name": "Alpha Genes",
-      "steamId": "2891845502",
+      "author": "Sarg Bjornson",
+      "name": "Alpha Mechs",
+      "steamId": "2973169158",
       "version": null
     },
     {
-      "author": "Lucius",
-      "name": "Alpha Genes Facial Animation",
-      "steamId": "3751293981",
-      "version": null
-    },
-    {
-      "author": "Sarg Bjornson,  Helixien,  Cassie,  Luizi,  Allie",
+      "author": "Sarg Bjornson,  Helixien,  Cassie,  Allie",
       "name": "Alpha Memes",
       "steamId": "2661356814",
+      "version": null
+    },
+    {
+      "author": "Sarg Bjornson",
+      "name": "Alpha Skills",
+      "steamId": "3448953006",
       "version": null
     },
     {
@@ -93,27 +63,9 @@
       "version": null
     },
     {
-      "author": "MrDeliberto",
-      "name": "Anomaly Risk Upgrade",
-      "steamId": "3267811325",
-      "version": null
-    },
-    {
-      "author": "EWyn",
-      "name": "Atelier Logic Firearms",
-      "steamId": "3544349984",
-      "version": "1.0"
-    },
-    {
-      "author": "Sovereign,  Elseud",
-      "name": "Beliar Xenotype",
-      "steamId": "3237072670",
-      "version": null
-    },
-    {
-      "author": "RedMattis",
-      "name": "Better Gene Inheritance",
-      "steamId": "3046776238",
+      "author": "Mortis, Aelflead Wayne, Elseud, DemonRoka, valzietine, MrHydralisk, BlackMarket420, Veltaris, B4ttl3m3d, GoGaTio",
+      "name": "Apex Mechanoids",
+      "steamId": "3792325789",
       "version": null
     },
     {
@@ -144,25 +96,7 @@
       "author": "Andreas Pardeike",
       "name": "Camera+",
       "steamId": "867467808",
-      "version": "3.4.5.0"
-    },
-    {
-      "author": "ferny",
-      "name": "Character Development",
-      "steamId": "3770112044",
-      "version": null
-    },
-    {
-      "author": "Ren7z",
-      "name": "Clean Textures",
-      "steamId": "2865361569",
-      "version": null
-    },
-    {
-      "author": "avilmask",
-      "name": "Common Sense",
-      "steamId": "1561769193",
-      "version": null
+      "version": "3.4.9.0"
     },
     {
       "author": "Ludeon Studios",
@@ -171,51 +105,9 @@
       "version": null
     },
     {
-      "author": "NotherKiller",
-      "name": "Corrosion / Anomaly",
-      "steamId": "3731466157",
-      "version": null
-    },
-    {
-      "author": "SirVan,  RedMattis,  Alite ect",
-      "name": "Dark Ages : Beasts and Monsters",
-      "steamId": "3472275628",
-      "version": null
-    },
-    {
-      "author": "Milkwater",
-      "name": "Destiny Exotic Weapons",
-      "steamId": "3496200631",
-      "version": null
-    },
-    {
-      "author": "ROO",
-      "name": "Don't burn my cpu Shamblers!",
-      "steamId": "3473093099",
-      "version": null
-    },
-    {
-      "author": "RedMattis",
-      "name": "Drafted Auto-Combat",
-      "steamId": "3546270076",
-      "version": null
-    },
-    {
-      "author": "telardo",
-      "name": "DragSelect",
-      "steamId": "2599942235",
-      "version": "1.6.0.2"
-    },
-    {
       "author": "Touchnir",
       "name": "Dynamic Anime Combat",
       "steamId": "3775675828",
-      "version": null
-    },
-    {
-      "author": "alite",
-      "name": "EBSG Framework",
-      "steamId": "3112549163",
       "version": null
     },
     {
@@ -226,14 +118,8 @@
     },
     {
       "author": "Erin",
-      "name": "Erin's Hairstyles 2",
-      "steamId": "2849477421",
-      "version": null
-    },
-    {
-      "author": "Sovereign",
-      "name": "Geist Xenotype",
-      "steamId": "3564732214",
+      "name": "Erin's Hairstyles - Redux",
+      "steamId": "2361911135",
       "version": null
     },
     {
@@ -243,40 +129,28 @@
       "version": null
     },
     {
-      "author": "Taggerung,  Mr Samuel Streamer",
-      "name": "Grignr Happens By",
-      "steamId": "2932093508",
-      "version": null
-    },
-    {
-      "author": "Butterfish,  Shashlichnik ;p (aka Шашлычник ;р)",
-      "name": "Hair Modding Plus (continued)",
-      "steamId": "2947607004",
-      "version": null
-    },
-    {
       "author": "Andreas Pardeike",
       "name": "Harmony",
       "steamId": "2009463077",
-      "version": "2.4.2.0"
+      "version": "3.0.4.0"
     },
     {
-      "author": "Seanbeag",
-      "name": "HC Creatures Continued",
-      "steamId": "3641332277",
+      "author": "Smuffle,  OMGSplat",
+      "name": "Harvest Organs Post Mortem Continued",
+      "steamId": "1204502413",
       "version": null
     },
     {
-      "author": "UnlimitedHugs",
-      "name": "HugsLib",
-      "steamId": "818773962",
+      "author": "Hautarche",
+      "name": "Hauts' Added Traits",
+      "steamId": "3422847391",
       "version": null
     },
     {
-      "author": "Netrve",
-      "name": "Hunters Use Melee! (Continued)",
-      "steamId": "2900108163",
-      "version": "1.6.0"
+      "author": "Hautarche",
+      "name": "Hauts' Framework",
+      "steamId": "3422815711",
+      "version": null
     },
     {
       "author": "Ludeon Studios",
@@ -285,63 +159,21 @@
       "version": null
     },
     {
-      "author": "Zaf",
-      "name": "Inject Genes",
-      "steamId": "2918091446",
-      "version": null
-    },
-    {
-      "author": "Turnovus",
-      "name": "Integrated Genes",
-      "steamId": "2884115974",
-      "version": "1.8.0"
-    },
-    {
       "author": "Jaxe",
       "name": "Interaction Bubbles",
       "steamId": "1516158345",
       "version": null
     },
     {
-      "author": "turkler",
-      "name": "Intimacy - Friends n' Lovers",
-      "steamId": "3498422643",
-      "version": null
-    },
-    {
-      "author": "Linnun",
-      "name": "Keep Converting",
-      "steamId": "3461478214",
-      "version": null
+      "author": "Jelly Creative",
+      "name": "ISEKAI RPG LEVELING",
+      "steamId": "3657580708",
+      "version": "1.2.1"
     },
     {
       "author": "Leo39994",
       "name": "Leo - Events",
       "steamId": "3730168769",
-      "version": null
-    },
-    {
-      "author": "akaimokou",
-      "name": "Limbus NPC Hair",
-      "steamId": "3595299886",
-      "version": null
-    },
-    {
-      "author": "Player",
-      "name": "Lobotomy Corp EGO Weapons",
-      "steamId": "3767446802",
-      "version": null
-    },
-    {
-      "author": "Lanilor",
-      "name": "Loot Boxes (Continued)",
-      "steamId": "3258852853",
-      "version": "1.6.0"
-    },
-    {
-      "author": "Jechto",
-      "name": "LootBoxes - Rimworld Surprise Mechanics",
-      "steamId": "3032305623",
       "version": null
     },
     {
@@ -357,39 +189,21 @@
       "version": null
     },
     {
-      "author": "Holgast",
-      "name": "Mewgenics Animal Names",
-      "steamId": "3664753026",
+      "author": "Andromeda",
+      "name": "Milky Way",
+      "steamId": "3773448562",
       "version": null
     },
     {
       "author": "ViralReaction",
       "name": "Missile Girl - Performance Mod",
       "steamId": "3712928623",
-      "version": null
-    },
-    {
-      "author": "Arquebus",
-      "name": "More Persona Traits",
-      "steamId": "2863308112",
-      "version": null
+      "version": "1.7.0.0"
     },
     {
       "author": "Arkymn",
       "name": "More Trait Slots",
       "steamId": "3639215530",
-      "version": null
-    },
-    {
-      "author": "Morphium",
-      "name": "Morphs Assorted: Hairs",
-      "steamId": "2718021679",
-      "version": null
-    },
-    {
-      "author": "Moth Gaming",
-      "name": "Moth's Project Moon Things",
-      "steamId": "3384372059",
       "version": null
     },
     {
@@ -405,33 +219,9 @@
       "version": null
     },
     {
-      "author": "Nixte24",
-      "name": "Nixte's Hair Salon",
-      "steamId": "3785962373",
-      "version": null
-    },
-    {
-      "author": "Zaljerem",
-      "name": "Oddities: Weapons Module (Continued)",
-      "steamId": "3267983524",
-      "version": "1.0.3"
-    },
-    {
       "author": "Ludeon Studios",
       "name": "Odyssey",
       "steamId": null,
-      "version": null
-    },
-    {
-      "author": "SeoHyeon",
-      "name": "Optimization: Meats - C# Edition",
-      "steamId": "2542931556",
-      "version": null
-    },
-    {
-      "author": "D4egon",
-      "name": "Pawn Chronicles: Personal Epics",
-      "steamId": "3726344914",
       "version": null
     },
     {
@@ -441,51 +231,15 @@
       "version": null
     },
     {
-      "author": "Arkymn",
-      "name": "Performance Esmolas",
-      "steamId": "3676343434",
+      "author": "Meme Goddess",
+      "name": "Pick Up And Haul - Continued",
+      "steamId": "3526273433",
       "version": null
     },
     {
-      "author": "Taranchuk",
-      "name": "Performance Optimizer",
-      "steamId": "2664723367",
-      "version": null
-    },
-    {
-      "author": "Pesky",
-      "name": "Pesky's Petrikin Xenotype",
-      "steamId": "3760366318",
-      "version": null
-    },
-    {
-      "author": "Mehni",
-      "name": "Pick Up And Haul",
-      "steamId": "1279012058",
-      "version": null
-    },
-    {
-      "author": "Velcroboy",
-      "name": "Process Neutroamine from Chemfuel",
-      "steamId": "2292061018",
-      "version": null
-    },
-    {
-      "author": "Kilo",
-      "name": "R Corp Armor",
-      "steamId": "3751702997",
-      "version": null
-    },
-    {
-      "author": "Kilo",
-      "name": "R Corp Weapons",
-      "steamId": "3779928250",
-      "version": null
-    },
-    {
-      "author": "mastertea",
-      "name": "RandomPlus",
-      "steamId": "1434137894",
+      "author": "Reel",
+      "name": "Reel's Expanded Storage",
+      "steamId": "3237638097",
       "version": null
     },
     {
@@ -501,45 +255,9 @@
       "version": null
     },
     {
-      "author": "Kronos",
-      "name": "Rimbus Company-LCB Weapons",
-      "steamId": "3207545256",
-      "version": null
-    },
-    {
       "author": "Font",
       "name": "Rimesis",
       "steamId": "3767949538",
-      "version": null
-    },
-    {
-      "author": "Jaxe",
-      "name": "RimHUD",
-      "steamId": "1508850027",
-      "version": null
-    },
-    {
-      "author": "rooki1",
-      "name": "Rimsenal Xenotype Pack - Askbarn",
-      "steamId": "2918812858",
-      "version": null
-    },
-    {
-      "author": "CeroForGrill",
-      "name": "Rimsenal Xenotype Pack - Harana",
-      "steamId": "3228637524",
-      "version": null
-    },
-    {
-      "author": "CeroForGrill",
-      "name": "Rimsenal Xenotype Pack - Zohar",
-      "steamId": "3504125251",
-      "version": null
-    },
-    {
-      "author": "rooki1",
-      "name": "Rimsenal: Murder diversified",
-      "steamId": "725947920",
       "version": null
     },
     {
@@ -555,16 +273,10 @@
       "version": null
     },
     {
-      "author": "Kokkido",
-      "name": "Savage Tiger Sword Trait",
-      "steamId": "3654221713",
+      "author": "Raccoon Cuddler",
+      "name": "Show Hair Under Stuff",
+      "steamId": "3255379190",
       "version": null
-    },
-    {
-      "author": "Mlie",
-      "name": "Show Me Your Hands",
-      "steamId": "2475965842",
-      "version": "1.6.8"
     },
     {
       "author": "Sarg",
@@ -573,9 +285,9 @@
       "version": null
     },
     {
-      "author": "SunsAGaslight",
-      "name": "Teto Hair Mod",
-      "steamId": "3291665183",
+      "author": "dhultgren",
+      "name": "Smarter Construction",
+      "steamId": "2202185773",
       "version": null
     },
     {
@@ -585,10 +297,16 @@
       "version": null
     },
     {
-      "author": "Kilo",
-      "name": "Udjat/LCA Vanguard Equipment",
-      "steamId": "3682577450",
-      "version": null
+      "author": "Sam Hunt",
+      "name": "Unique Melee Weapons",
+      "steamId": "3776637622",
+      "version": "1.6.1"
+    },
+    {
+      "author": "Sam Hunt",
+      "name": "Unique Weapons Unbound",
+      "steamId": "3707263149",
+      "version": "1.9.0"
     },
     {
       "author": "Sarg Bjornson,  Oskar Potocki",
@@ -597,15 +315,27 @@
       "version": null
     },
     {
-      "author": "Oskar Potocki,  xrushha,  SmashPhil,  legodude17",
-      "name": "Vanilla Apparel Expanded — Accessories",
-      "steamId": "2521176396",
+      "author": "Oskar Potocki,  Trunken,  Sarg Bjornson",
+      "name": "Vanilla Armour Expanded",
+      "steamId": "1814988282",
+      "version": null
+    },
+    {
+      "author": "Oskar Potocki,  Legodude17,  Sarg Bjornson",
+      "name": "Vanilla Aspirations Expanded",
+      "steamId": "3268401022",
       "version": null
     },
     {
       "author": "Oskar Potocki,  Legodude17",
       "name": "Vanilla Backstories Expanded",
       "steamId": "2861806869",
+      "version": null
+    },
+    {
+      "author": "Oskar Potocki,  Taranchuk",
+      "name": "Vanilla Books Expanded",
+      "steamId": "2193152410",
       "version": null
     },
     {
@@ -633,9 +363,39 @@
       "version": null
     },
     {
-      "author": "Oskar Potocki,  xrushha,  Taranchuk,  Sarg Bjornson",
-      "name": "Vanilla Factions Expanded - Tribals",
-      "steamId": "3079786283",
+      "author": "Oskar Potocki,  Sarg Bjornson,  erdelf,  Roolo,  Smash Phil,  Taranchuk,  xrushha,  Kikohi,  legodude17",
+      "name": "Vanilla Factions Expanded - Pirates",
+      "steamId": "2723801948",
+      "version": null
+    },
+    {
+      "author": "Oskar Potocki,  dninemfive,  Kikohi,  Sarg",
+      "name": "Vanilla Furniture Expanded - Farming",
+      "steamId": "1957158779",
+      "version": null
+    },
+    {
+      "author": "Oskar Potocki,  Sarg Bjornson",
+      "name": "Vanilla Furniture Expanded - Power",
+      "steamId": "2062943477",
+      "version": null
+    },
+    {
+      "author": "Oskar Potocki,  Sarg Bjornson",
+      "name": "Vanilla Furniture Expanded - Props and Decor",
+      "steamId": "2102143149",
+      "version": null
+    },
+    {
+      "author": "Oskar Potocki,  XeoNovaDan",
+      "name": "Vanilla Hair Expanded",
+      "steamId": "1888705256",
+      "version": null
+    },
+    {
+      "author": "Oskar Potocki,  Sarg Bjornson,  Chowder",
+      "name": "Vanilla Ideology Expanded - Memes and Structures",
+      "steamId": "2636329500",
       "version": null
     },
     {
@@ -645,21 +405,39 @@
       "version": null
     },
     {
+      "author": "Oskar Potocki,  Sarg Bjornson,  Chowder",
+      "name": "Vanilla Plants Expanded",
+      "steamId": "2134308522",
+      "version": null
+    },
+    {
       "author": "erdelf,  Oskar Potocki,  legodude17,  Taranchuk,  xrushha,  Sarg Bjornson,  Sir Van,  Reann Shepard",
       "name": "Vanilla Psycasts Expanded",
       "steamId": "2842502659",
       "version": null
     },
     {
-      "author": "Oskar Potocki,  Taranchuk,  Reann Shepard,  Sir Van",
-      "name": "Vanilla Psycasts Expanded - Hemosage",
-      "steamId": "2990596478",
-      "version": "1.0.2"
-    },
-    {
       "author": "Oskar Potocki,  xrushha,  Taranchuk,  Sarg",
       "name": "Vanilla Races Expanded - Hussar",
       "steamId": "2893586390",
+      "version": null
+    },
+    {
+      "author": "Oskar Potocki,  Sarg Bjornson,  Erin",
+      "name": "Vanilla Races Expanded - Sanguophage",
+      "steamId": "2963116383",
+      "version": null
+    },
+    {
+      "author": "legodude17,  Oskar Potocki,  Sarg Bjornson",
+      "name": "Vanilla Skills Expanded",
+      "steamId": "3400246558",
+      "version": null
+    },
+    {
+      "author": "Oskar Potocki,  Taranchuk",
+      "name": "Vanilla Social Interactions Expanded",
+      "steamId": "2439736083",
       "version": null
     },
     {
@@ -675,46 +453,22 @@
       "version": null
     },
     {
-      "author": "Sentinel",
-      "name": "VPE - Aeromancer",
-      "steamId": "3548321284",
-      "version": "1.0"
-    },
-    {
-      "author": "Morton",
-      "name": "VPE - Aeromancer (Retexture)",
-      "steamId": "3724996100",
+      "author": "Oskar Potocki,  Sokyran,  Taranchuk,  Sarg Bjornson",
+      "name": "Vanilla Weapons Expanded",
+      "steamId": "1814383360",
       "version": null
     },
     {
-      "author": "Kilo",
-      "name": "W Corp Equipment",
-      "steamId": "3710713557",
+      "author": "JI_Won",
+      "name": "Won hair_men",
+      "steamId": "1879950403",
       "version": null
     },
     {
-      "author": "Waggish Pluto",
-      "name": "Xenotype Summary",
-      "steamId": "3710012135",
-      "version": null
-    },
-    {
-      "author": "Imranfish",
-      "name": "XML Extensions",
-      "steamId": "2574315206",
-      "version": null
-    },
-    {
-      "author": "YAYO,  Soky",
-      "name": "Yayo's Animation (Continued)",
-      "steamId": "2877292196",
-      "version": null
-    },
-    {
-      "author": "SeoHyeon",
-      "name": "Yet Another Research Tree (YART)",
-      "steamId": "3745434121",
-      "version": null
+      "author": "Zaljerem",
+      "name": "World Map Beautification Project (Continued)",
+      "steamId": "3266720501",
+      "version": "1.1.3"
     }
   ]
 }

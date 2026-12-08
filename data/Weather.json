@@ -9,7 +9,7 @@
     "Enabled": true,
     "ModSource": "Core",
     "modactive": true,
-    "Version": 1
+    "Version": 2
   },
   "Fog": {
     "DefName": "Fog",
@@ -21,7 +21,7 @@
     "Enabled": true,
     "ModSource": "Core",
     "modactive": true,
-    "Version": 1
+    "Version": 2
   },
   "Rain": {
     "DefName": "Rain",
@@ -33,7 +33,7 @@
     "Enabled": true,
     "ModSource": "Core",
     "modactive": true,
-    "Version": 1
+    "Version": 2
   },
   "DryThunderstorm": {
     "DefName": "DryThunderstorm",
@@ -45,7 +45,7 @@
     "Enabled": true,
     "ModSource": "Core",
     "modactive": true,
-    "Version": 1
+    "Version": 2
   },
   "RainyThunderstorm": {
     "DefName": "RainyThunderstorm",
@@ -57,7 +57,7 @@
     "Enabled": true,
     "ModSource": "Core",
     "modactive": true,
-    "Version": 1
+    "Version": 2
   },
   "FoggyRain": {
     "DefName": "FoggyRain",
@@ -69,7 +69,7 @@
     "Enabled": true,
     "ModSource": "Core",
     "modactive": true,
-    "Version": 1
+    "Version": 2
   },
   "SnowHard": {
     "DefName": "SnowHard",
@@ -81,7 +81,7 @@
     "Enabled": true,
     "ModSource": "Core",
     "modactive": true,
-    "Version": 1
+    "Version": 2
   },
   "SnowGentle": {
     "DefName": "SnowGentle",
@@ -93,7 +93,7 @@
     "Enabled": true,
     "ModSource": "Core",
     "modactive": true,
-    "Version": 1
+    "Version": 2
   },
   "BloodRain": {
     "DefName": "BloodRain",
@@ -102,10 +102,10 @@
     "BaseCost": 600,
     "KarmaType": "Doom",
     "EventCap": 3,
-    "Enabled": true,
+    "Enabled": false,
     "ModSource": "Anomaly",
     "modactive": true,
-    "Version": 1
+    "Version": 2
   },
   "Windy": {
     "DefName": "Windy",
@@ -117,7 +117,7 @@
     "Enabled": true,
     "ModSource": "Odyssey",
     "modactive": true,
-    "Version": 1
+    "Version": 2
   },
   "ToxRain": {
     "DefName": "ToxRain",
@@ -129,7 +129,7 @@
     "Enabled": true,
     "ModSource": "Odyssey",
     "modactive": true,
-    "Version": 1
+    "Version": 2
   },
   "Sandstorm": {
     "DefName": "Sandstorm",
@@ -141,7 +141,7 @@
     "Enabled": true,
     "ModSource": "Odyssey",
     "modactive": true,
-    "Version": 1
+    "Version": 2
   },
   "BlindFog": {
     "DefName": "BlindFog",
@@ -153,7 +153,7 @@
     "Enabled": true,
     "ModSource": "Odyssey",
     "modactive": true,
-    "Version": 1
+    "Version": 2
   },
   "Overcast": {
     "DefName": "Overcast",
@@ -165,7 +165,7 @@
     "Enabled": true,
     "ModSource": "Odyssey",
     "modactive": true,
-    "Version": 1
+    "Version": 2
   },
   "Blizzard": {
     "DefName": "Blizzard",
@@ -177,7 +177,7 @@
     "Enabled": true,
     "ModSource": "Odyssey",
     "modactive": true,
-    "Version": 1
+    "Version": 2
   },
   "TorrentialRain": {
     "DefName": "TorrentialRain",
@@ -189,67 +189,7 @@
     "Enabled": true,
     "ModSource": "Odyssey",
     "modactive": true,
-    "Version": 1
-  },
-  "VEE_Whiteout": {
-    "DefName": "VEE_Whiteout",
-    "Label": "whiteout",
-    "Description": "Heavy, chilling snow that severely reduces the accuracy of ranged weapons, extinguishes fire and slows people down.",
-    "BaseCost": 175,
-    "KarmaType": "Neutral",
-    "EventCap": 3,
-    "Enabled": false,
-    "ModSource": "Vanilla Events Expanded",
-    "modactive": true,
-    "Version": 1
-  },
-  "VEE_Swelter": {
-    "DefName": "VEE_Swelter",
-    "Label": "swelter",
-    "Description": "An unnatural, oppressive heat.",
-    "BaseCost": 175,
-    "KarmaType": "Neutral",
-    "EventCap": 3,
-    "Enabled": false,
-    "ModSource": "Vanilla Events Expanded",
-    "modactive": true,
-    "Version": 1
-  },
-  "VEE_Inferno": {
-    "DefName": "VEE_Inferno",
-    "Label": "inferno",
-    "Description": "A catastrophic, unnatural, oppressive heat.",
-    "BaseCost": 175,
-    "KarmaType": "Neutral",
-    "EventCap": 3,
-    "Enabled": false,
-    "ModSource": "Vanilla Events Expanded",
-    "modactive": true,
-    "Version": 1
-  },
-  "VEE_PsychicRain": {
-    "DefName": "VEE_PsychicRain",
-    "Label": "psychic rain",
-    "Description": "A seemingly supernatural rain that alters the very composition of time. Any person or creature not under a roof will age significantly faster.",
-    "BaseCost": 150,
-    "KarmaType": "Neutral",
-    "EventCap": 3,
-    "Enabled": false,
-    "ModSource": "Vanilla Events Expanded",
-    "modactive": true,
-    "Version": 1
-  },
-  "VEE_LongNight": {
-    "DefName": "VEE_LongNight",
-    "Label": "long night",
-    "Description": "A catastrophic celestial eclipse that blankets the world in an endless, freezing twilight, forcing the world to adapt to artificial light and increased psychic sensitivity as nocturnal predators and subterranean threats emerge in the darkness.",
-    "BaseCost": 175,
-    "KarmaType": "Neutral",
-    "EventCap": 3,
-    "Enabled": false,
-    "ModSource": "Vanilla Events Expanded",
-    "modactive": true,
-    "Version": 1
+    "Version": 2
   },
   "VPE_Hurricane": {
     "DefName": "VPE_Hurricane",
@@ -261,31 +201,79 @@
     "Enabled": false,
     "ModSource": "Vanilla Psycasts Expanded",
     "modactive": true,
-    "Version": 1
+    "Version": 2
   },
-  "VPEH_Bloodstorm": {
-    "DefName": "VPEH_Bloodstorm",
-    "Label": "bloodstorm",
-    "Description": "Mystical downpour of blood, caused by forbidden hemosage psycast. While non-hemogenic individuals are choking on blood, sanguophages regenerate hemogen and can cast psycasts without worrying about psychic heat.",
-    "BaseCost": 600,
-    "KarmaType": "Doom",
-    "EventCap": 3,
-    "Enabled": false,
-    "ModSource": "Vanilla Psycasts Expanded - Hemosage",
-    "modactive": true,
-    "Version": 1
-  },
-  "DeltaStreamSTNL": {
-    "DefName": "DeltaStreamSTNL",
-    "Label": "Delta Stream",
-    "Description": "A large tornado in the sky, strong enough to overpower other weather conditions, wind speed is increased massively.",
+  "VEE_Whiteout": {
+    "DefName": "VEE_Whiteout",
+    "Label": "whiteout",
+    "Description": "Heavy, chilling snow that severely reduces the accuracy of ranged weapons, extinguishes fire and slows people down.",
     "BaseCost": 175,
     "KarmaType": "Neutral",
     "EventCap": 3,
     "Enabled": false,
-    "ModSource": "VPE - Aeromancer",
+    "ModSource": "Vanilla Events Expanded",
     "modactive": true,
-    "Version": 1
+    "Version": 2
+  },
+  "VEE_Swelter": {
+    "DefName": "VEE_Swelter",
+    "Label": "swelter",
+    "Description": "An unnatural, oppressive heat.",
+    "BaseCost": 175,
+    "KarmaType": "Neutral",
+    "EventCap": 3,
+    "Enabled": false,
+    "ModSource": "Vanilla Events Expanded",
+    "modactive": true,
+    "Version": 2
+  },
+  "VEE_Inferno": {
+    "DefName": "VEE_Inferno",
+    "Label": "inferno",
+    "Description": "A catastrophic, unnatural, oppressive heat.",
+    "BaseCost": 175,
+    "KarmaType": "Neutral",
+    "EventCap": 3,
+    "Enabled": false,
+    "ModSource": "Vanilla Events Expanded",
+    "modactive": true,
+    "Version": 2
+  },
+  "VEE_PsychicRain": {
+    "DefName": "VEE_PsychicRain",
+    "Label": "psychic rain",
+    "Description": "A seemingly supernatural rain that alters the very composition of time. Any person or creature not under a roof will age significantly faster.",
+    "BaseCost": 150,
+    "KarmaType": "Neutral",
+    "EventCap": 3,
+    "Enabled": false,
+    "ModSource": "Vanilla Events Expanded",
+    "modactive": true,
+    "Version": 2
+  },
+  "VEE_LongNight": {
+    "DefName": "VEE_LongNight",
+    "Label": "long night",
+    "Description": "A catastrophic celestial eclipse that blankets the world in an endless, freezing twilight, forcing the world to adapt to artificial light and increased psychic sensitivity as nocturnal predators and subterranean threats emerge in the darkness.",
+    "BaseCost": 175,
+    "KarmaType": "Neutral",
+    "EventCap": 3,
+    "Enabled": false,
+    "ModSource": "Vanilla Events Expanded",
+    "modactive": true,
+    "Version": 2
+  },
+  "VPE_RadioactiveFog": {
+    "DefName": "VPE_RadioactiveFog",
+    "Label": "radioactive fog",
+    "Description": "A Nuclear reactor's meltdown has freed a cloud of radioactive material. This fog will hinder ranged attacks until it dissipates.",
+    "BaseCost": 150,
+    "KarmaType": "Neutral",
+    "EventCap": 3,
+    "Enabled": false,
+    "ModSource": "Vanilla Furniture Expanded - Power",
+    "modactive": true,
+    "Version": 2
   },
   "VEE_FertileRains": {
     "DefName": "VEE_FertileRains",
@@ -297,7 +285,7 @@
     "Enabled": false,
     "ModSource": "Vanilla Landmarks Expanded",
     "modactive": true,
-    "Version": 1
+    "Version": 2
   },
   "VEE_DustStorm": {
     "DefName": "VEE_DustStorm",
@@ -309,6 +297,6 @@
     "Enabled": false,
     "ModSource": "Vanilla Landmarks Expanded",
     "modactive": true,
-    "Version": 1
+    "Version": 2
   }
 }
