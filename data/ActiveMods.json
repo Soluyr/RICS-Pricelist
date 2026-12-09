@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-12-08T15:05:42.5718235Z",
-  "totalActiveMods": 78,
+  "exportedAt": "2026-12-09T15:04:37.8342921Z",
+  "totalActiveMods": 119,
   "mods": [
     {
       "author": "Captolamia",
@@ -12,6 +12,12 @@
       "author": "Nals",
       "name": "[NL] Facial Animation - WIP",
       "steamId": "1635901197",
+      "version": null
+    },
+    {
+      "author": "seobongzu",
+      "name": "[sbz] Neat Storage",
+      "steamId": "3416243474",
       "version": null
     },
     {
@@ -39,6 +45,18 @@
       "version": null
     },
     {
+      "author": "Allie,  Erin,  Major Quadrangle,  Matsay,  Sarg",
+      "name": "Alpha Genes",
+      "steamId": "2891845502",
+      "version": null
+    },
+    {
+      "author": "Lucius",
+      "name": "Alpha Genes Facial Animation",
+      "steamId": "3751293981",
+      "version": null
+    },
+    {
       "author": "Sarg Bjornson",
       "name": "Alpha Mechs",
       "steamId": "2973169158",
@@ -57,6 +75,12 @@
       "version": null
     },
     {
+      "author": "Ancot",
+      "name": "Ancot Library",
+      "steamId": "2988801276",
+      "version": null
+    },
+    {
       "author": "Ludeon Studios",
       "name": "Anomaly",
       "steamId": null,
@@ -66,6 +90,18 @@
       "author": "Mortis, Aelflead Wayne, Elseud, DemonRoka, valzietine, MrHydralisk, BlackMarket420, Veltaris, B4ttl3m3d, GoGaTio",
       "name": "Apex Mechanoids",
       "steamId": "3792325789",
+      "version": null
+    },
+    {
+      "author": "EWyn",
+      "name": "Atelier Logic Firearms",
+      "steamId": "3544349984",
+      "version": "1.0"
+    },
+    {
+      "author": "Sovereign,  Elseud",
+      "name": "Beliar Xenotype",
+      "steamId": "3237072670",
       "version": null
     },
     {
@@ -99,15 +135,33 @@
       "version": "3.4.9.0"
     },
     {
+      "author": "avilmask",
+      "name": "Common Sense",
+      "steamId": "1561769193",
+      "version": null
+    },
+    {
       "author": "Ludeon Studios",
       "name": "Core",
       "steamId": null,
       "version": null
     },
     {
+      "author": "RedMattis",
+      "name": "Drafted Auto-Combat",
+      "steamId": "3546270076",
+      "version": null
+    },
+    {
       "author": "Touchnir",
       "name": "Dynamic Anime Combat",
       "steamId": "3775675828",
+      "version": null
+    },
+    {
+      "author": "alite",
+      "name": "EBSG Framework",
+      "steamId": "3112549163",
       "version": null
     },
     {
@@ -123,9 +177,21 @@
       "version": null
     },
     {
+      "author": "Sovereign",
+      "name": "Geist Xenotype",
+      "steamId": "3564732214",
+      "version": null
+    },
+    {
       "author": "m00nl1ght",
       "name": "Geological Landforms",
       "steamId": "2773943594",
+      "version": null
+    },
+    {
+      "author": "Butterfish,  Shashlichnik ;p (aka Шашлычник ;р)",
+      "name": "Hair Modding Plus (continued)",
+      "steamId": "2947607004",
       "version": null
     },
     {
@@ -153,6 +219,12 @@
       "version": null
     },
     {
+      "author": "UnlimitedHugs",
+      "name": "HugsLib",
+      "steamId": "818773962",
+      "version": null
+    },
+    {
       "author": "Ludeon Studios",
       "name": "Ideology",
       "steamId": null,
@@ -171,9 +243,69 @@
       "version": "1.2.1"
     },
     {
+      "author": "Fan",
+      "name": "Lævateinn (Limbus Company)",
+      "steamId": "3845698680",
+      "version": null
+    },
+    {
       "author": "Leo39994",
       "name": "Leo - Events",
       "steamId": "3730168769",
+      "version": null
+    },
+    {
+      "author": "Shapto",
+      "name": "Limbus Company: Arayashiki",
+      "steamId": "3809843475",
+      "version": null
+    },
+    {
+      "author": "Shapto",
+      "name": "Limbus Company: Gungnir",
+      "steamId": "3816047030",
+      "version": null
+    },
+    {
+      "author": "AEWV",
+      "name": "Limbus Company: KuroKumo Weapons",
+      "steamId": "3847746343",
+      "version": null
+    },
+    {
+      "author": "Shapto",
+      "name": "Limbus Company: Tiantui Star's Blade",
+      "steamId": "3819814549",
+      "version": null
+    },
+    {
+      "author": "myhomE",
+      "name": "Limbus Hair",
+      "steamId": "3033080577",
+      "version": null
+    },
+    {
+      "author": "akaimokou",
+      "name": "Limbus NPC Hair",
+      "steamId": "3595299886",
+      "version": null
+    },
+    {
+      "author": "thekiborg",
+      "name": "Limbus Relic Weapons",
+      "steamId": "3793643834",
+      "version": null
+    },
+    {
+      "author": "wx78",
+      "name": "LimbusCompany 异常框架",
+      "steamId": "3849546763",
+      "version": null
+    },
+    {
+      "author": "Player",
+      "name": "Lobotomy Corp EGO Weapons",
+      "steamId": "3767446802",
       "version": null
     },
     {
@@ -207,6 +339,24 @@
       "version": null
     },
     {
+      "author": "Moth Gaming",
+      "name": "Moth's Project Moon Things",
+      "steamId": "3384372059",
+      "version": null
+    },
+    {
+      "author": "MrDeliberto (1.6 remake, code, and localization)",
+      "name": "Mrd_LobCorp Anomaly Pack",
+      "steamId": "3802774440",
+      "version": null
+    },
+    {
+      "author": "Sovereign, Elseud, DetVisor, Visandar, Alite",
+      "name": "Nephilim Xenotype Reborn",
+      "steamId": "3542508261",
+      "version": null
+    },
+    {
       "author": "Andromeda",
       "name": "Nice Bill Tab",
       "steamId": "3520130671",
@@ -231,9 +381,39 @@
       "version": null
     },
     {
+      "author": "Pesky",
+      "name": "Pesky's Petrikin Xenotype",
+      "steamId": "3760366318",
+      "version": null
+    },
+    {
+      "author": "Zzyxzz",
+      "name": "Pick Up and Haul - Continued",
+      "steamId": "3829549663",
+      "version": "0.6.0"
+    },
+    {
       "author": "Meme Goddess",
       "name": "Pick Up And Haul - Continued",
       "steamId": "3526273433",
+      "version": null
+    },
+    {
+      "author": "Kilo",
+      "name": "R Corp Armor",
+      "steamId": "3751702997",
+      "version": null
+    },
+    {
+      "author": "Kilo",
+      "name": "R Corp Weapons",
+      "steamId": "3779928250",
+      "version": null
+    },
+    {
+      "author": "Lucifer",
+      "name": "Realistic Rooms Rewritten",
+      "steamId": "2558042766",
       "version": null
     },
     {
@@ -250,6 +430,12 @@
     },
     {
       "author": "Uuugggg",
+      "name": "Replace Stuff",
+      "steamId": "1372003680",
+      "version": null
+    },
+    {
+      "author": "Uuugggg",
       "name": "Replace Stuff - Continued",
       "steamId": "3526354009",
       "version": null
@@ -261,10 +447,28 @@
       "version": null
     },
     {
+      "author": "Jaxe",
+      "name": "RimHUD",
+      "steamId": "1508850027",
+      "version": null
+    },
+    {
+      "author": "CeroForGrill",
+      "name": "Rimsenal Xenotype Pack - Harana",
+      "steamId": "3228637524",
+      "version": null
+    },
+    {
       "author": "kanboru",
       "name": "Rimworld Interactive Chat Service - Addon",
       "steamId": "3760183125",
       "version": null
+    },
+    {
+      "author": "telardo",
+      "name": "Romance On The Rim",
+      "steamId": "2654432921",
+      "version": "1.6.1.0"
     },
     {
       "author": "Ludeon Studios",
@@ -276,6 +480,12 @@
       "author": "Raccoon Cuddler",
       "name": "Show Hair Under Stuff",
       "steamId": "3255379190",
+      "version": null
+    },
+    {
+      "author": "Shapto",
+      "name": "Singularity Framework",
+      "steamId": "3816043922",
       "version": null
     },
     {
@@ -291,9 +501,21 @@
       "version": null
     },
     {
+      "author": "Weilbyte",
+      "name": "Snap Out!",
+      "steamId": "1319782555",
+      "version": null
+    },
+    {
       "author": "Goji",
       "name": "The Sims Traits",
       "steamId": "3604588393",
+      "version": null
+    },
+    {
+      "author": "Kilo",
+      "name": "Udjat/LCA Vanguard Equipment",
+      "steamId": "3682577450",
       "version": null
     },
     {
@@ -307,6 +529,12 @@
       "name": "Unique Weapons Unbound",
       "steamId": "3707263149",
       "version": "1.9.0"
+    },
+    {
+      "author": "SirVan",
+      "name": "Van's Ogrok Xenotype",
+      "steamId": "3852093405",
+      "version": null
     },
     {
       "author": "Sarg Bjornson,  Oskar Potocki",
@@ -459,6 +687,18 @@
       "version": null
     },
     {
+      "author": "Kilo",
+      "name": "W Corp Equipment",
+      "steamId": "3710713557",
+      "version": null
+    },
+    {
+      "author": "Tixiv",
+      "name": "Who shot my leg off?",
+      "steamId": "3491552121",
+      "version": null
+    },
+    {
       "author": "JI_Won",
       "name": "Won hair_men",
       "steamId": "1879950403",
@@ -469,6 +709,12 @@
       "name": "World Map Beautification Project (Continued)",
       "steamId": "3266720501",
       "version": "1.1.3"
+    },
+    {
+      "author": "YAYO,  Soky",
+      "name": "Yayo's Animation (Continued)",
+      "steamId": "2877292196",
+      "version": null
     }
   ]
 }
