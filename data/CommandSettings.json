@@ -1,6 +1,6 @@
 {
   "givecoins": {
-    "Enabled": true,
+    "Enabled": false,
     "CooldownSeconds": 0,
     "Cost": 0,
     "SupportsCost": false,
@@ -20,7 +20,7 @@
     "CustomData": ""
   },
   "givekarma": {
-    "Enabled": true,
+    "Enabled": false,
     "CooldownSeconds": 0,
     "Cost": 0,
     "SupportsCost": false,
@@ -300,7 +300,7 @@
     "CustomData": ""
   },
   "removetrait": {
-    "Enabled": true,
+    "Enabled": false,
     "CooldownSeconds": 0,
     "Cost": 0,
     "SupportsCost": false,
@@ -320,7 +320,7 @@
     "CustomData": ""
   },
   "replacetrait": {
-    "Enabled": true,
+    "Enabled": false,
     "CooldownSeconds": 0,
     "Cost": 0,
     "SupportsCost": false,
@@ -340,7 +340,7 @@
     "CustomData": ""
   },
   "settraits": {
-    "Enabled": true,
+    "Enabled": false,
     "CooldownSeconds": 0,
     "Cost": 0,
     "SupportsCost": false,
@@ -1108,7 +1108,7 @@
     "RequiresConfirmation": false,
     "CommandAlias": "",
     "useCommandCooldown": true,
-    "MaxUsesPerCooldownPeriod": 0,
+    "MaxUsesPerCooldownPeriod": 10000,
     "Label": "Leave",
     "CommandDescription": "Release your assigned pawn",
     "ExcludeFromPricelist": false,
@@ -2371,6 +2371,46 @@
     "MaxUsesPerCooldownPeriod": 0,
     "Label": "LayeredApparelCommand",
     "CommandDescription": "Cosmetic clothing",
+    "ExcludeFromPricelist": false,
+    "AllowedRaidTypes": [],
+    "AllowedRaidStrategies": [],
+    "DefaultLootBoxSize": 1,
+    "MinLootBoxSize": 1,
+    "MaxLootBoxSize": 10,
+    "CustomData": ""
+  },
+  "vote": {
+    "Enabled": true,
+    "CooldownSeconds": 0,
+    "Cost": 0,
+    "SupportsCost": false,
+    "PermissionLevel": "everyone",
+    "RequiresConfirmation": false,
+    "CommandAlias": "",
+    "useCommandCooldown": false,
+    "MaxUsesPerCooldownPeriod": 0,
+    "Label": "vote",
+    "CommandDescription": "Vote on the current storyteller ballot. Alias: !v",
+    "ExcludeFromPricelist": false,
+    "AllowedRaidTypes": [],
+    "AllowedRaidStrategies": [],
+    "DefaultLootBoxSize": 1,
+    "MinLootBoxSize": 1,
+    "MaxLootBoxSize": 10,
+    "CustomData": ""
+  },
+  "voteclose": {
+    "Enabled": true,
+    "CooldownSeconds": 0,
+    "Cost": 0,
+    "SupportsCost": false,
+    "PermissionLevel": "moderator",
+    "RequiresConfirmation": false,
+    "CommandAlias": "",
+    "useCommandCooldown": false,
+    "MaxUsesPerCooldownPeriod": 0,
+    "Label": "vote close",
+    "CommandDescription": "Moderator. Close the current storyteller vote and fire the winner now.",
     "ExcludeFromPricelist": false,
     "AllowedRaidTypes": [],
     "AllowedRaidStrategies": [],

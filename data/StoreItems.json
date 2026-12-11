@@ -23614,7 +23614,7 @@
       "Category": "Production",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_FlatCraftingBench": {
       "DefName": "MA_FlatCraftingBench",
@@ -23630,7 +23630,7 @@
       "Category": "Production",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_FlatCookingTable": {
       "DefName": "MA_FlatCookingTable",
@@ -23646,7 +23646,7 @@
       "Category": "Production",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_PlastemmothTusk": {
       "DefName": "MA_PlastemmothTusk",
@@ -23662,7 +23662,7 @@
       "Category": "Weapon",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_DeermossHorn": {
       "DefName": "MA_DeermossHorn",
@@ -23678,7 +23678,7 @@
       "Category": "Weapon",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_Emberheart": {
       "DefName": "MA_Emberheart",
@@ -23694,7 +23694,7 @@
       "Category": "Misc",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_ScarSaberTooth": {
       "DefName": "MA_ScarSaberTooth",
@@ -23710,7 +23710,7 @@
       "Category": "Misc",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_GnautHorn": {
       "DefName": "MA_GnautHorn",
@@ -23726,7 +23726,7 @@
       "Category": "Weapon",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_DuskhornHorn": {
       "DefName": "MA_DuskhornHorn",
@@ -23742,7 +23742,7 @@
       "Category": "Weapon",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_RaptorkhanClaw": {
       "DefName": "MA_RaptorkhanClaw",
@@ -23758,7 +23758,7 @@
       "Category": "Misc",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_HellboarLiver": {
       "DefName": "MA_HellboarLiver",
@@ -23774,7 +23774,7 @@
       "Category": "Misc",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_HarpeagleFeather": {
       "DefName": "MA_HarpeagleFeather",
@@ -23790,7 +23790,7 @@
       "Category": "Misc",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_Brontorhin": {
       "DefName": "MA_Brontorhin",
@@ -23806,7 +23806,7 @@
       "Category": "Weapon",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_SivatheriumHorn": {
       "DefName": "MA_SivatheriumHorn",
@@ -23822,7 +23822,7 @@
       "Category": "Weapon",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_AminoxHorn": {
       "DefName": "MA_AminoxHorn",
@@ -23838,7 +23838,7 @@
       "Category": "Weapon",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_CapryakHorn": {
       "DefName": "MA_CapryakHorn",
@@ -23854,7 +23854,7 @@
       "Category": "Weapon",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_MossmireDraught": {
       "DefName": "MA_MossmireDraught",
@@ -23870,7 +23870,7 @@
       "Category": "Drugs",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_Duskyakult": {
       "DefName": "MA_Duskyakult",
@@ -23886,7 +23886,7 @@
       "Category": "Animal products",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_Caprodka": {
       "DefName": "MA_Caprodka",
@@ -23902,7 +23902,7 @@
       "Category": "Drugs",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_AmineSerum": {
       "DefName": "MA_AmineSerum",
@@ -23918,7 +23918,7 @@
       "Category": "Drugs",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_ScarodonHeartPotion": {
       "DefName": "MA_ScarodonHeartPotion",
@@ -23934,7 +23934,7 @@
       "Category": "Drugs",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_HellboarLiverPotion": {
       "DefName": "MA_HellboarLiverPotion",
@@ -23950,7 +23950,7 @@
       "Category": "Drugs",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_SivaDustIvoryPotion": {
       "DefName": "MA_SivaDustIvoryPotion",
@@ -23966,7 +23966,7 @@
       "Category": "Drugs",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_CapryakCheese": {
       "DefName": "MA_CapryakCheese",
@@ -23982,7 +23982,7 @@
       "Category": "Meals",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_DuskhornCheese": {
       "DefName": "MA_DuskhornCheese",
@@ -23998,7 +23998,7 @@
       "Category": "Meals",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_AminoxBlueCheese": {
       "DefName": "MA_AminoxBlueCheese",
@@ -24014,7 +24014,7 @@
       "Category": "Meals",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_EmberheartSlices": {
       "DefName": "MA_EmberheartSlices",
@@ -24030,7 +24030,7 @@
       "Category": "Drugs",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_HellboarLiverSlice": {
       "DefName": "MA_HellboarLiverSlice",
@@ -24046,7 +24046,7 @@
       "Category": "Drugs",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_SkyfeatherPipe": {
       "DefName": "MA_SkyfeatherPipe",
@@ -24062,7 +24062,7 @@
       "Category": "Drugs",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_SivaDustIvory": {
       "DefName": "MA_SivaDustIvory",
@@ -24078,7 +24078,7 @@
       "Category": "Drugs",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_Fatkibble": {
       "DefName": "MA_Fatkibble",
@@ -24094,7 +24094,7 @@
       "Category": "Foods",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_MegaBacon": {
       "DefName": "MA_MegaBacon",
@@ -24110,7 +24110,7 @@
       "Category": "Meals",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_MegaBeef": {
       "DefName": "MA_MegaBeef",
@@ -24126,7 +24126,7 @@
       "Category": "Meals",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_FriedLegs": {
       "DefName": "MA_FriedLegs",
@@ -24142,7 +24142,7 @@
       "Category": "Meals",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_MarrowJelly": {
       "DefName": "MA_MarrowJelly",
@@ -24158,7 +24158,7 @@
       "Category": "Meals",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_WildButter": {
       "DefName": "MA_WildButter",
@@ -24174,7 +24174,7 @@
       "Category": "Meals",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_GiantFriedEgg": {
       "DefName": "MA_GiantFriedEgg",
@@ -24190,7 +24190,7 @@
       "Category": "Meals",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_WildFat": {
       "DefName": "MA_WildFat",
@@ -24206,7 +24206,7 @@
       "Category": "Animal products",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_MycorgloomSpore": {
       "DefName": "MA_MycorgloomSpore",
@@ -24222,7 +24222,7 @@
       "Category": "Animal products",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_MeatshroomBolus": {
       "DefName": "MA_MeatshroomBolus",
@@ -24238,7 +24238,7 @@
       "Category": "Meat",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_PlastemmothMeat": {
       "DefName": "MA_PlastemmothMeat",
@@ -24254,7 +24254,7 @@
       "Category": "Meat",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_ScarodonMeat": {
       "DefName": "MA_ScarodonMeat",
@@ -24270,7 +24270,7 @@
       "Category": "Meat",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_DuskhornMeat": {
       "DefName": "MA_DuskhornMeat",
@@ -24286,7 +24286,7 @@
       "Category": "Meat",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_HippoMeat": {
       "DefName": "MA_HippoMeat",
@@ -24302,7 +24302,7 @@
       "Category": "Meat",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_RaptorkhanMeat": {
       "DefName": "MA_RaptorkhanMeat",
@@ -24318,7 +24318,7 @@
       "Category": "Meat",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_HarpeagleLegs": {
       "DefName": "MA_HarpeagleLegs",
@@ -24334,7 +24334,7 @@
       "Category": "Meat",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_WorhinMeat": {
       "DefName": "MA_WorhinMeat",
@@ -24350,7 +24350,7 @@
       "Category": "Meat",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_GnautBeef": {
       "DefName": "MA_GnautBeef",
@@ -24366,7 +24366,7 @@
       "Category": "Meat",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_SporemoleMeat": {
       "DefName": "MA_SporemoleMeat",
@@ -24382,7 +24382,7 @@
       "Category": "Meat",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_HorseBeef": {
       "DefName": "MA_HorseBeef",
@@ -24398,7 +24398,7 @@
       "Category": "Meat",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_DunbearMeat": {
       "DefName": "MA_DunbearMeat",
@@ -24414,7 +24414,7 @@
       "Category": "Meat",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_SivatheriumMeat": {
       "DefName": "MA_SivatheriumMeat",
@@ -24430,7 +24430,7 @@
       "Category": "Meat",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_HellboarMeat": {
       "DefName": "MA_HellboarMeat",
@@ -24446,7 +24446,7 @@
       "Category": "Meat",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_BirdMeat": {
       "DefName": "MA_BirdMeat",
@@ -24462,7 +24462,7 @@
       "Category": "Meat",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_AmineMeat": {
       "DefName": "MA_AmineMeat",
@@ -24478,7 +24478,7 @@
       "Category": "Meat",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_CapryakMeat": {
       "DefName": "MA_CapryakMeat",
@@ -24494,7 +24494,7 @@
       "Category": "Meat",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_MossmireMilk": {
       "DefName": "MA_MossmireMilk",
@@ -24510,7 +24510,7 @@
       "Category": "Animal products",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_AminoMilk": {
       "DefName": "MA_AminoMilk",
@@ -24526,7 +24526,7 @@
       "Category": "Animal products",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_DuskMilk": {
       "DefName": "MA_DuskMilk",
@@ -24542,7 +24542,7 @@
       "Category": "Animal products",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_CapryakMilk": {
       "DefName": "MA_CapryakMilk",
@@ -24558,7 +24558,7 @@
       "Category": "Animal products",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_MegaBone": {
       "DefName": "MA_MegaBone",
@@ -24574,7 +24574,7 @@
       "Category": "Raw resources",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_Steelbone": {
       "DefName": "MA_Steelbone",
@@ -24590,7 +24590,7 @@
       "Category": "Raw resources",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_Plastite": {
       "DefName": "MA_Plastite",
@@ -24606,7 +24606,7 @@
       "Category": "Raw resources",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_Leather_Plastehide": {
       "DefName": "MA_Leather_Plastehide",
@@ -24622,7 +24622,7 @@
       "Category": "Leathers",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_Leather_Deermoss": {
       "DefName": "MA_Leather_Deermoss",
@@ -24638,7 +24638,7 @@
       "Category": "Leathers",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_Leather_Scarodon": {
       "DefName": "MA_Leather_Scarodon",
@@ -24654,7 +24654,7 @@
       "Category": "Leathers",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_Leather_Duskhorn": {
       "DefName": "MA_Leather_Duskhorn",
@@ -24670,7 +24670,7 @@
       "Category": "Leathers",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_DuskWool": {
       "DefName": "MA_DuskWool",
@@ -24686,7 +24686,7 @@
       "Category": "Wools",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_WorhinWool": {
       "DefName": "MA_WorhinWool",
@@ -24702,7 +24702,7 @@
       "Category": "Wools",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_Leather_Furpotamus": {
       "DefName": "MA_Leather_Furpotamus",
@@ -24718,7 +24718,7 @@
       "Category": "Leathers",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_Leather_Raptorkhan": {
       "DefName": "MA_Leather_Raptorkhan",
@@ -24734,7 +24734,7 @@
       "Category": "Leathers",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_Leather_Hellboar": {
       "DefName": "MA_Leather_Hellboar",
@@ -24750,7 +24750,7 @@
       "Category": "Leathers",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_Leather_Harpeagle": {
       "DefName": "MA_Leather_Harpeagle",
@@ -24766,7 +24766,7 @@
       "Category": "Leathers",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_Leather_Worhin": {
       "DefName": "MA_Leather_Worhin",
@@ -24782,7 +24782,7 @@
       "Category": "Leathers",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_Leather_Gnaut": {
       "DefName": "MA_Leather_Gnaut",
@@ -24798,7 +24798,7 @@
       "Category": "Leathers",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_Leather_Sporemole": {
       "DefName": "MA_Leather_Sporemole",
@@ -24814,7 +24814,7 @@
       "Category": "Leathers",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_Leather_Direhorse": {
       "DefName": "MA_Leather_Direhorse",
@@ -24830,7 +24830,7 @@
       "Category": "Leathers",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_DirehorseWool": {
       "DefName": "MA_DirehorseWool",
@@ -24846,7 +24846,7 @@
       "Category": "Wools",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_Leather_Dunbear": {
       "DefName": "MA_Leather_Dunbear",
@@ -24862,7 +24862,7 @@
       "Category": "Leathers",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_Leather_Sivatherium": {
       "DefName": "MA_Leather_Sivatherium",
@@ -24878,7 +24878,7 @@
       "Category": "Leathers",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_Leather_Simbakub": {
       "DefName": "MA_Leather_Simbakub",
@@ -24894,7 +24894,7 @@
       "Category": "Leathers",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_Leather_SimbakubAlpha": {
       "DefName": "MA_Leather_SimbakubAlpha",
@@ -24910,7 +24910,7 @@
       "Category": "Leathers",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_Leather_Aminox": {
       "DefName": "MA_Leather_Aminox",
@@ -24926,7 +24926,7 @@
       "Category": "Leathers",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_AminoxWool": {
       "DefName": "MA_AminoxWool",
@@ -24942,7 +24942,7 @@
       "Category": "Wools",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_Leather_Capryak": {
       "DefName": "MA_Leather_Capryak",
@@ -24958,7 +24958,7 @@
       "Category": "Leathers",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_CapryakWool": {
       "DefName": "MA_CapryakWool",
@@ -24974,7 +24974,7 @@
       "Category": "Wools",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_VerdantBow": {
       "DefName": "MA_VerdantBow",
@@ -24990,7 +24990,7 @@
       "Category": "Weapon",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_CapryakScatterbow": {
       "DefName": "MA_CapryakScatterbow",
@@ -25006,7 +25006,7 @@
       "Category": "Weapon",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_Rhinhammer": {
       "DefName": "MA_Rhinhammer",
@@ -25022,7 +25022,7 @@
       "Category": "Weapon",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_ClawSaber": {
       "DefName": "MA_ClawSaber",
@@ -25038,7 +25038,7 @@
       "Category": "Weapon",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_ScarodonFangDagger": {
       "DefName": "MA_ScarodonFangDagger",
@@ -25054,7 +25054,7 @@
       "Category": "Weapon",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_MegaboneClub": {
       "DefName": "MA_MegaboneClub",
@@ -25070,7 +25070,7 @@
       "Category": "Weapon",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_GnautHornMace": {
       "DefName": "MA_GnautHornMace",
@@ -25086,7 +25086,7 @@
       "Category": "Weapon",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_DuskSpear": {
       "DefName": "MA_DuskSpear",
@@ -25102,7 +25102,7 @@
       "Category": "Weapon",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_AminoxWarmaul": {
       "DefName": "MA_AminoxWarmaul",
@@ -25118,7 +25118,7 @@
       "Category": "Weapon",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_Aminox": {
       "DefName": "MA_Aminox",
@@ -25134,7 +25134,7 @@
       "Category": "Animals",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_Capryak": {
       "DefName": "MA_Capryak",
@@ -25150,7 +25150,7 @@
       "Category": "Animals",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_Deermoss": {
       "DefName": "MA_Deermoss",
@@ -25166,7 +25166,7 @@
       "Category": "Animals",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_HealmossFiber": {
       "DefName": "MA_HealmossFiber",
@@ -25182,7 +25182,7 @@
       "Category": "Drugs",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_Direhorse": {
       "DefName": "MA_Direhorse",
@@ -25198,7 +25198,7 @@
       "Category": "Animals",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_Dunbear": {
       "DefName": "MA_Dunbear",
@@ -25214,7 +25214,7 @@
       "Category": "Animals",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_Duskhorn": {
       "DefName": "MA_Duskhorn",
@@ -25230,7 +25230,7 @@
       "Category": "Animals",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_Furpotamus": {
       "DefName": "MA_Furpotamus",
@@ -25246,7 +25246,7 @@
       "Category": "Animals",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_Gnaut": {
       "DefName": "MA_Gnaut",
@@ -25262,7 +25262,7 @@
       "Category": "Animals",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_Harpeagle": {
       "DefName": "MA_Harpeagle",
@@ -25278,7 +25278,7 @@
       "Category": "Animals",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_HarpeagleEggUnfertilized": {
       "DefName": "MA_HarpeagleEggUnfertilized",
@@ -25294,7 +25294,7 @@
       "Category": "Eggs (unfert.)",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_HarpeagleEggFertilized": {
       "DefName": "MA_HarpeagleEggFertilized",
@@ -25310,7 +25310,7 @@
       "Category": "Eggs (fert.)",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_Hellboar": {
       "DefName": "MA_Hellboar",
@@ -25326,7 +25326,7 @@
       "Category": "Animals",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_Manehound": {
       "DefName": "MA_Manehound",
@@ -25342,7 +25342,7 @@
       "Category": "Animals",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_Narkospider": {
       "DefName": "MA_Narkospider",
@@ -25358,7 +25358,7 @@
       "Category": "Animals",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_Plastemmoth": {
       "DefName": "MA_Plastemmoth",
@@ -25374,7 +25374,7 @@
       "Category": "Animals",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_PlastemmothAlpha": {
       "DefName": "MA_PlastemmothAlpha",
@@ -25390,7 +25390,7 @@
       "Category": "Animals",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_Raptorkhan": {
       "DefName": "MA_Raptorkhan",
@@ -25406,7 +25406,7 @@
       "Category": "Animals",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_RaptorkhanEggUnfertilized": {
       "DefName": "MA_RaptorkhanEggUnfertilized",
@@ -25422,7 +25422,7 @@
       "Category": "Eggs (unfert.)",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_RaptorkhanEggFertilized": {
       "DefName": "MA_RaptorkhanEggFertilized",
@@ -25438,7 +25438,7 @@
       "Category": "Eggs (fert.)",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_Scarodon": {
       "DefName": "MA_Scarodon",
@@ -25454,7 +25454,7 @@
       "Category": "Animals",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_Simbakub": {
       "DefName": "MA_Simbakub",
@@ -25470,7 +25470,7 @@
       "Category": "Animals",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_SimbakubAlpha": {
       "DefName": "MA_SimbakubAlpha",
@@ -25486,7 +25486,7 @@
       "Category": "Animals",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_Sivatherium": {
       "DefName": "MA_Sivatherium",
@@ -25502,7 +25502,7 @@
       "Category": "Animals",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_Sporemole": {
       "DefName": "MA_Sporemole",
@@ -25518,7 +25518,7 @@
       "Category": "Animals",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "MA_Worhin": {
       "DefName": "MA_Worhin",
@@ -25534,7 +25534,7 @@
       "Category": "Animals",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "ReelStorageAnimalFeeder": {
       "DefName": "ReelStorageAnimalFeeder",
@@ -26702,7 +26702,7 @@
       "Category": "Apparel",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "RotR_RoseOfRebirthSeed": {
       "DefName": "RotR_RoseOfRebirthSeed",
@@ -26718,7 +26718,7 @@
       "Category": "Misc",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "RotR_StardustBracelet": {
       "DefName": "RotR_StardustBracelet",
@@ -26734,7 +26734,7 @@
       "Category": "Apparel",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "UMW_Axe_Unique": {
       "DefName": "UMW_Axe_Unique",
@@ -33438,7 +33438,7 @@
       "Category": "Meat",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "Meat_MA_Harpeagle": {
       "DefName": "Meat_MA_Harpeagle",
@@ -33454,7 +33454,7 @@
       "Category": "Meat",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "Meat_MA_Manehound": {
       "DefName": "Meat_MA_Manehound",
@@ -33470,7 +33470,7 @@
       "Category": "Meat",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "Meat_MA_Simbakub": {
       "DefName": "Meat_MA_Simbakub",
@@ -33486,7 +33486,7 @@
       "Category": "Meat",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "Meat_MA_SimbakubAlpha": {
       "DefName": "Meat_MA_SimbakubAlpha",
@@ -33502,7 +33502,7 @@
       "Category": "Meat",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": false
+      "modactive": true
     },
     "Meat_AEXP_Giraffe": {
       "DefName": "Meat_AEXP_Giraffe",
@@ -37228,6 +37228,3558 @@
       "Mod": "Hauts' Added Traits",
       "BasePrice": 1700,
       "Category": "Psytrainers",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "sbz_DisplayTable": {
+      "DefName": "sbz_DisplayTable",
+      "CustomName": "Display case",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "[sbz] Neat Storage",
+      "BasePrice": 21,
+      "Category": "Furniture",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "sbz_RoundPedestal": {
+      "DefName": "sbz_RoundPedestal",
+      "CustomName": "Round pedestal",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "[sbz] Neat Storage",
+      "BasePrice": 21,
+      "Category": "Furniture",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "sbz_TallCrate": {
+      "DefName": "sbz_TallCrate",
+      "CustomName": "Tall crate",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "[sbz] Neat Storage",
+      "BasePrice": 167,
+      "Category": "Furniture",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "sbz_Crate": {
+      "DefName": "sbz_Crate",
+      "CustomName": "Large crate",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "[sbz] Neat Storage",
+      "BasePrice": 167,
+      "Category": "Furniture",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "sbz_MidCrate": {
+      "DefName": "sbz_MidCrate",
+      "CustomName": "Crate",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "[sbz] Neat Storage",
+      "BasePrice": 84,
+      "Category": "Furniture",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "sbz_SmallCrate": {
+      "DefName": "sbz_SmallCrate",
+      "CustomName": "Small crate",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "[sbz] Neat Storage",
+      "BasePrice": 42,
+      "Category": "Furniture",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "sbz_Pallet": {
+      "DefName": "sbz_Pallet",
+      "CustomName": "Pallet",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "[sbz] Neat Storage",
+      "BasePrice": 167,
+      "Category": "Furniture",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "sbz_HalfPallet": {
+      "DefName": "sbz_HalfPallet",
+      "CustomName": "Half pallet",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "[sbz] Neat Storage",
+      "BasePrice": 84,
+      "Category": "Furniture",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "sbz_MiniPallet": {
+      "DefName": "sbz_MiniPallet",
+      "CustomName": "Mini pallet",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "[sbz] Neat Storage",
+      "BasePrice": 42,
+      "Category": "Furniture",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "sbz_DisplayCabinet": {
+      "DefName": "sbz_DisplayCabinet",
+      "CustomName": "Display cabinet",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "[sbz] Neat Storage",
+      "BasePrice": 52,
+      "Category": "Furniture",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "sbz_NarrowDisplayCabinet": {
+      "DefName": "sbz_NarrowDisplayCabinet",
+      "CustomName": "Narrow display cabinet",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "[sbz] Neat Storage",
+      "BasePrice": 31,
+      "Category": "Furniture",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "sbz_TwoTierDisplayShelf": {
+      "DefName": "sbz_TwoTierDisplayShelf",
+      "CustomName": "2-tier display shelf",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "[sbz] Neat Storage",
+      "BasePrice": 84,
+      "Category": "Furniture",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "sbz_DisplayShelf": {
+      "DefName": "sbz_DisplayShelf",
+      "CustomName": "Display shelf",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "[sbz] Neat Storage",
+      "BasePrice": 42,
+      "Category": "Furniture",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "sbz_SmallDisplayShelf": {
+      "DefName": "sbz_SmallDisplayShelf",
+      "CustomName": "Small display shelf",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "[sbz] Neat Storage",
+      "BasePrice": 21,
+      "Category": "Furniture",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "sbz_MeatHook": {
+      "DefName": "sbz_MeatHook",
+      "CustomName": "Meat hook",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "[sbz] Neat Storage",
+      "BasePrice": 84,
+      "Category": "Furniture",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "sbz_TextileRack": {
+      "DefName": "sbz_TextileRack",
+      "CustomName": "Textile rack",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "[sbz] Neat Storage",
+      "BasePrice": 42,
+      "Category": "Furniture",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "sbz_Safe": {
+      "DefName": "sbz_Safe",
+      "CustomName": "Safe",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "[sbz] Neat Storage",
+      "BasePrice": 42,
+      "Category": "Furniture",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "sbz_Drum": {
+      "DefName": "sbz_Drum",
+      "CustomName": "Drum",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "[sbz] Neat Storage",
+      "BasePrice": 42,
+      "Category": "Furniture",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "sbz_OpenShelf": {
+      "DefName": "sbz_OpenShelf",
+      "CustomName": "Open shelf",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "[sbz] Neat Storage",
+      "BasePrice": 84,
+      "Category": "Furniture",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "sbz_TallDisplayShelf": {
+      "DefName": "sbz_TallDisplayShelf",
+      "CustomName": "Tall shelf",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "[sbz] Neat Storage",
+      "BasePrice": 84,
+      "Category": "Furniture",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "sbz_NarrowTallDisplayShelf": {
+      "DefName": "sbz_NarrowTallDisplayShelf",
+      "CustomName": "Narrow tall shelf",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "[sbz] Neat Storage",
+      "BasePrice": 42,
+      "Category": "Furniture",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "sbz_WideHangerShelf": {
+      "DefName": "sbz_WideHangerShelf",
+      "CustomName": "Wardrobe",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "[sbz] Neat Storage",
+      "BasePrice": 52,
+      "Category": "Furniture",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "sbz_HangerShelf": {
+      "DefName": "sbz_HangerShelf",
+      "CustomName": "Narrow wardrobe",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "[sbz] Neat Storage",
+      "BasePrice": 31,
+      "Category": "Furniture",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "sbz_HorizontalWeaponRack": {
+      "DefName": "sbz_HorizontalWeaponRack",
+      "CustomName": "Horizontal weapon rack",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "[sbz] Neat Storage",
+      "BasePrice": 84,
+      "Category": "Furniture",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "sbz_VerticalWeaponRack": {
+      "DefName": "sbz_VerticalWeaponRack",
+      "CustomName": "Vertical weapon rack",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "[sbz] Neat Storage",
+      "BasePrice": 84,
+      "Category": "Furniture",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "sbz_WeaponRack": {
+      "DefName": "sbz_WeaponRack",
+      "CustomName": "Weapon rack",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "[sbz] Neat Storage",
+      "BasePrice": 42,
+      "Category": "Furniture",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "ExecutionerMask": {
+      "DefName": "ExecutionerMask",
+      "CustomName": "Executioner's mask",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "Atelier Logic Firearms",
+      "BasePrice": 880,
+      "Category": "Apparel",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "Atelier_Logic_PR": {
+      "DefName": "Atelier_Logic_PR",
+      "CustomName": "Atelier Logic precision rail rifle",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "Atelier Logic Firearms",
+      "BasePrice": 1370,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "Atelier_Logic_PAS": {
+      "DefName": "Atelier_Logic_PAS",
+      "CustomName": "Atelier Logic rail rifle",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "Atelier Logic Firearms",
+      "BasePrice": 1170,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "Atelier_Logic_R": {
+      "DefName": "Atelier_Logic_R",
+      "CustomName": "Atelier Logic rail revolver",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "Atelier Logic Firearms",
+      "BasePrice": 860,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "Atelier_Logic_PR_Unique": {
+      "DefName": "Atelier_Logic_PR_Unique",
+      "CustomName": "Unique precision rifle",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "Atelier Logic Firearms",
+      "BasePrice": 14350,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "Atelier_Logic_PAS_Unique": {
+      "DefName": "Atelier_Logic_PAS_Unique",
+      "CustomName": "Unique rail-assisted shotgun",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "Atelier Logic Firearms",
+      "BasePrice": 13350,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "Atelier_Logic_R_Unique": {
+      "DefName": "Atelier_Logic_R_Unique",
+      "CustomName": "Unique rail-assisted revolver",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "Atelier Logic Firearms",
+      "BasePrice": 11800,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "LC_Laevateinn_Sealed": {
+      "DefName": "LC_Laevateinn_Sealed",
+      "CustomName": "Sealed sword",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "Lævateinn (Limbus Company)",
+      "BasePrice": 2000,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "LC_Laevateinn_SealFirst": {
+      "DefName": "LC_Laevateinn_SealFirst",
+      "CustomName": "Sword (first seal removed)",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "Lævateinn (Limbus Company)",
+      "BasePrice": 2000,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "LC_Laevateinn_SealSecond": {
+      "DefName": "LC_Laevateinn_SealSecond",
+      "CustomName": "Sword (second seal removed)",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "Lævateinn (Limbus Company)",
+      "BasePrice": 2000,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "LC_Laevateinn_Unsealed": {
+      "DefName": "LC_Laevateinn_Unsealed",
+      "CustomName": "Lævateinn",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "Lævateinn (Limbus Company)",
+      "BasePrice": 2000,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "Arayashiki_Sheathed": {
+      "DefName": "Arayashiki_Sheathed",
+      "CustomName": "Arayashiki (Sheathed)",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "Limbus Company: Arayashiki",
+      "BasePrice": 10000,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "Arayashiki": {
+      "DefName": "Arayashiki",
+      "CustomName": "Arayashiki",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "Limbus Company: Arayashiki",
+      "BasePrice": 10000,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "Gungnir": {
+      "DefName": "Gungnir",
+      "CustomName": "Gungnir",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "Limbus Company: Gungnir",
+      "BasePrice": 5000,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "KK_Katana_Standard": {
+      "DefName": "KK_Katana_Standard",
+      "CustomName": "Kurokumo Blade - Resplendence",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "Limbus Company: KuroKumo Weapons",
+      "BasePrice": 235,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "KK_Katana_Master": {
+      "DefName": "KK_Katana_Master",
+      "CustomName": "Kurokumo Blade - Sublimity",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "Limbus Company: KuroKumo Weapons",
+      "BasePrice": 1675,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "TiantuiStarsBlade": {
+      "DefName": "TiantuiStarsBlade",
+      "CustomName": "Tiantui Star's Blade",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "Limbus Company: Tiantui Star's Blade",
+      "BasePrice": 3000,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "LRW_ArayashikiSheathed": {
+      "DefName": "LRW_ArayashikiSheathed",
+      "CustomName": "Tiansha Star's Blade",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "Limbus Relic Weapons",
+      "BasePrice": 5000,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "LRW_ArayashikiUnsheathed": {
+      "DefName": "LRW_ArayashikiUnsheathed",
+      "CustomName": "Tiansha Star's Blade",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "Limbus Relic Weapons",
+      "BasePrice": 5000,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "LRW_DihuiSheathed": {
+      "DefName": "LRW_DihuiSheathed",
+      "CustomName": "Dihui Star's Blade",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "Limbus Relic Weapons",
+      "BasePrice": 5000,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "LRW_DihuiUnsheathed": {
+      "DefName": "LRW_DihuiUnsheathed",
+      "CustomName": "Dihui Star's Blade",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "Limbus Relic Weapons",
+      "BasePrice": 5000,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "LRW_EyeOfOdin": {
+      "DefName": "LRW_EyeOfOdin",
+      "CustomName": "Eye of Odin",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Limbus Relic Weapons",
+      "BasePrice": 3000,
+      "Category": "Ultratech",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "LRW_LaevateinnSealed": {
+      "DefName": "LRW_LaevateinnSealed",
+      "CustomName": "Lævateinn (Sealed)",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "Limbus Relic Weapons",
+      "BasePrice": 5000,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "LRW_LaevateinnFirst": {
+      "DefName": "LRW_LaevateinnFirst",
+      "CustomName": "Lævateinn (First Seal Removed)",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "Limbus Relic Weapons",
+      "BasePrice": 5000,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "LRW_LaevateinnSecond": {
+      "DefName": "LRW_LaevateinnSecond",
+      "CustomName": "Lævateinn (Second Seal Removed)",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "Limbus Relic Weapons",
+      "BasePrice": 5000,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "LRW_Laevateinn": {
+      "DefName": "LRW_Laevateinn",
+      "CustomName": "Lævateinn",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "Limbus Relic Weapons",
+      "BasePrice": 5000,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "LRW_MoonlitAzureBlade": {
+      "DefName": "LRW_MoonlitAzureBlade",
+      "CustomName": "Moonlit Azure Blade",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "Limbus Relic Weapons",
+      "BasePrice": 5000,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "LRW_ValencinaSwords": {
+      "DefName": "LRW_ValencinaSwords",
+      "CustomName": "Signature Palermitan-style swords",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "Limbus Relic Weapons",
+      "BasePrice": 5000,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "LC_DeviceWorkbench_Test": {
+      "DefName": "LC_DeviceWorkbench_Test",
+      "CustomName": "装置组装台（测试）",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "LimbusCompany 异常框架",
+      "BasePrice": 71,
+      "Category": "Production",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": false
+    },
+    "LC_Grenade_SealedMaggots": {
+      "DefName": "LC_Grenade_SealedMaggots",
+      "CustomName": "Sealed Maggots",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "LimbusCompany 异常框架",
+      "BasePrice": 198,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": false
+    },
+    "LC_Grenade_Rainstorm": {
+      "DefName": "LC_Grenade_Rainstorm",
+      "CustomName": "Rainstorm",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "LimbusCompany 异常框架",
+      "BasePrice": 540,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": false
+    },
+    "LC_Grenade_Bleed": {
+      "DefName": "LC_Grenade_Bleed",
+      "CustomName": "血棉花",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "LimbusCompany 异常框架",
+      "BasePrice": 250,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": false
+    },
+    "LC_Grenade_Burn": {
+      "DefName": "LC_Grenade_Burn",
+      "CustomName": "尘归尘",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "LimbusCompany 异常框架",
+      "BasePrice": 240,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": false
+    },
+    "LC_Grenade_Sinking": {
+      "DefName": "LC_Grenade_Sinking",
+      "CustomName": "破碎罗盘",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "LimbusCompany 异常框架",
+      "BasePrice": 465,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": false
+    },
+    "LC_Grenade_Rupture": {
+      "DefName": "LC_Grenade_Rupture",
+      "CustomName": "快感",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "LimbusCompany 异常框架",
+      "BasePrice": 285,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": false
+    },
+    "LC_Grenade_Tremor": {
+      "DefName": "LC_Grenade_Tremor",
+      "CustomName": "生物剧毒药瓶",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "LimbusCompany 异常框架",
+      "BasePrice": 22,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": false
+    },
+    "LC_TestKnife_Bleed": {
+      "DefName": "LC_TestKnife_Bleed",
+      "CustomName": "Test Knife (Bleed)",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "LimbusCompany 异常框架",
+      "BasePrice": 60,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": false
+    },
+    "LC_TestKnife_Rupture": {
+      "DefName": "LC_TestKnife_Rupture",
+      "CustomName": "Test Knife (Rupture)",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "LimbusCompany 异常框架",
+      "BasePrice": 60,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": false
+    },
+    "LC_TestKnife_Tremor": {
+      "DefName": "LC_TestKnife_Tremor",
+      "CustomName": "Test Knife (Tremor)",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "LimbusCompany 异常框架",
+      "BasePrice": 60,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": false
+    },
+    "LC_TestKnife_Sinking": {
+      "DefName": "LC_TestKnife_Sinking",
+      "CustomName": "Test Knife (Sinking)",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "LimbusCompany 异常框架",
+      "BasePrice": 60,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": false
+    },
+    "LC_TestKnife_TremorBurst": {
+      "DefName": "LC_TestKnife_TremorBurst",
+      "CustomName": "Test Knife (Tremor Burst)",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "LimbusCompany 异常框架",
+      "BasePrice": 60,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": false
+    },
+    "LC_TestGun_Bleed": {
+      "DefName": "LC_TestGun_Bleed",
+      "CustomName": "Test Gun (Bleed)",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "LimbusCompany 异常框架",
+      "BasePrice": 86,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": false
+    },
+    "LC_TestGun_Rupture": {
+      "DefName": "LC_TestGun_Rupture",
+      "CustomName": "Test Gun (Rupture)",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "LimbusCompany 异常框架",
+      "BasePrice": 86,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": false
+    },
+    "LC_TestGun_Tremor": {
+      "DefName": "LC_TestGun_Tremor",
+      "CustomName": "Test Gun (Tremor)",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "LimbusCompany 异常框架",
+      "BasePrice": 86,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": false
+    },
+    "LC_TestGun_Sinking": {
+      "DefName": "LC_TestGun_Sinking",
+      "CustomName": "Test Gun (Sinking)",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "LimbusCompany 异常框架",
+      "BasePrice": 86,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": false
+    },
+    "LC_TestGun_TremorBurst": {
+      "DefName": "LC_TestGun_TremorBurst",
+      "CustomName": "Test Gun (Tremor Burst)",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "LimbusCompany 异常框架",
+      "BasePrice": 86,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": false
+    },
+    "LC_TestKnife_Breathing": {
+      "DefName": "LC_TestKnife_Breathing",
+      "CustomName": "Test Knife (Breathing)",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "LimbusCompany 异常框架",
+      "BasePrice": 60,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": false
+    },
+    "LC_TestGun_Breathing": {
+      "DefName": "LC_TestGun_Breathing",
+      "CustomName": "Test Gun (Breathing)",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "LimbusCompany 异常框架",
+      "BasePrice": 86,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": false
+    },
+    "Enkephalin": {
+      "DefName": "Enkephalin",
+      "CustomName": "Enkephalin",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 75,
+      "LimitMode": "OneStack",
+      "IsUsable": true,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Lobotomy Corp EGO Weapons",
+      "BasePrice": 15,
+      "Category": "Drugs",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "CensoredChild_Race": {
+      "DefName": "CensoredChild_Race",
+      "CustomName": "CENSORED_CHILD",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Lobotomy Corp EGO Weapons",
+      "BasePrice": 350,
+      "Category": "Animals",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "Censored_Weapon": {
+      "DefName": "Censored_Weapon",
+      "CustomName": "Censored",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "Lobotomy Corp EGO Weapons",
+      "BasePrice": 10000,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "Diffraction_Weapon": {
+      "DefName": "Diffraction_Weapon",
+      "CustomName": "Diffraction",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "Lobotomy Corp EGO Weapons",
+      "BasePrice": 8000,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "GoldenGreed_Weapon": {
+      "DefName": "GoldenGreed_Weapon",
+      "CustomName": "Golden Greed",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "Lobotomy Corp EGO Weapons",
+      "BasePrice": 10000,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "Lamp_Weapon": {
+      "DefName": "Lamp_Weapon",
+      "CustomName": "Lamp",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "Lobotomy Corp EGO Weapons",
+      "BasePrice": 8000,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "MagicBullet_Weapon": {
+      "DefName": "MagicBullet_Weapon",
+      "CustomName": "Magic Bullet",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "Lobotomy Corp EGO Weapons",
+      "BasePrice": 8000,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "Mimicry_Weapon": {
+      "DefName": "Mimicry_Weapon",
+      "CustomName": "Mimicry",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "Lobotomy Corp EGO Weapons",
+      "BasePrice": 10000,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "NothingThere_Race": {
+      "DefName": "NothingThere_Race",
+      "CustomName": "NothingThere",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Lobotomy Corp EGO Weapons",
+      "BasePrice": 1750,
+      "Category": "Animals",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "LimbusEGOWeapons_Weapon": {
+      "DefName": "LimbusEGOWeapons_Weapon",
+      "CustomName": "Red Eyes",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "Lobotomy Corp EGO Weapons",
+      "BasePrice": 4000,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "Repentance_Weapon": {
+      "DefName": "Repentance_Weapon",
+      "CustomName": "Penitence",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "Lobotomy Corp EGO Weapons",
+      "BasePrice": 2000,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "SolemnLament_Weapon_White": {
+      "DefName": "SolemnLament_Weapon_White",
+      "CustomName": "Solemn Lament (White)",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "Lobotomy Corp EGO Weapons",
+      "BasePrice": 8000,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "SolemnLament_Weapon_Black": {
+      "DefName": "SolemnLament_Weapon_Black",
+      "CustomName": "Solemn Lament (Black)",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "Lobotomy Corp EGO Weapons",
+      "BasePrice": 8000,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "SolemnLament_Weapon_Combined": {
+      "DefName": "SolemnLament_Weapon_Combined",
+      "CustomName": "Solemn Lament (Combined)",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "Lobotomy Corp EGO Weapons",
+      "BasePrice": 16000,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "TearsSword_Weapon": {
+      "DefName": "TearsSword_Weapon",
+      "CustomName": "Sword Sharpened by Tears",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "Lobotomy Corp EGO Weapons",
+      "BasePrice": 8000,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "Tough_Weapon": {
+      "DefName": "Tough_Weapon",
+      "CustomName": "Tough",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "Lobotomy Corp EGO Weapons",
+      "BasePrice": 4000,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "Moth_QueenieDress": {
+      "DefName": "Moth_QueenieDress",
+      "CustomName": "Queen of hatred's dress",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "Moth's Project Moon Things",
+      "BasePrice": 510,
+      "Category": "Apparel",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "Moth_LoveHateStaff": {
+      "DefName": "Moth_LoveHateStaff",
+      "CustomName": "In Name of Love and Hate",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "Moth's Project Moon Things",
+      "BasePrice": 905,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "Moth_MagicBulletGun": {
+      "DefName": "Moth_MagicBulletGun",
+      "CustomName": "Magic Bullet",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "Moth's Project Moon Things",
+      "BasePrice": 690,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "Moth_SolemnLamentW": {
+      "DefName": "Moth_SolemnLamentW",
+      "CustomName": "Solemn Lament(White)",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "Moth's Project Moon Things",
+      "BasePrice": 595,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "Moth_SolemnLamentB": {
+      "DefName": "Moth_SolemnLamentB",
+      "CustomName": "Solemn Lament(Black)",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "Moth's Project Moon Things",
+      "BasePrice": 595,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "KRC_RcFatigues": {
+      "DefName": "KRC_RcFatigues",
+      "CustomName": "R corp fatigues",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "R Corp Armor",
+      "BasePrice": 440,
+      "Category": "Apparel",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "KRC_RabbitHelmetTypeA": {
+      "DefName": "KRC_RabbitHelmetTypeA",
+      "CustomName": "R corp rabbit helmet (Type A)",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "R Corp Armor",
+      "BasePrice": 670,
+      "Category": "Apparel",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "KRC_RabbitHelmetTypeC": {
+      "DefName": "KRC_RabbitHelmetTypeC",
+      "CustomName": "R corp rabbit helmet (Type C)",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "R Corp Armor",
+      "BasePrice": 670,
+      "Category": "Apparel",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "KRC_RabbitHelmetTypeB": {
+      "DefName": "KRC_RabbitHelmetTypeB",
+      "CustomName": "R corp rabbit helmet (Type B)",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "R Corp Armor",
+      "BasePrice": 670,
+      "Category": "Apparel",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "KRC_ReindeerHelmetTypeA": {
+      "DefName": "KRC_ReindeerHelmetTypeA",
+      "CustomName": "R corp reindeer helmet (Type A)",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "R Corp Armor",
+      "BasePrice": 670,
+      "Category": "Apparel",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "KRC_ReindeerHelmetTypeB": {
+      "DefName": "KRC_ReindeerHelmetTypeB",
+      "CustomName": "R corp reindeer helmet (Type B)",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "R Corp Armor",
+      "BasePrice": 670,
+      "Category": "Apparel",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "KRC_ReindeerHelmetTypeC": {
+      "DefName": "KRC_ReindeerHelmetTypeC",
+      "CustomName": "R corp reindeer helmet (Type C)",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "R Corp Armor",
+      "BasePrice": 670,
+      "Category": "Apparel",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "KRC_RhinoHelmetTypeA": {
+      "DefName": "KRC_RhinoHelmetTypeA",
+      "CustomName": "R corp rhino helmet (Type A)",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "R Corp Armor",
+      "BasePrice": 670,
+      "Category": "Apparel",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "KRC_RhinoHelmetTypeB": {
+      "DefName": "KRC_RhinoHelmetTypeB",
+      "CustomName": "R corp rhino helmet (Type B)",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "R Corp Armor",
+      "BasePrice": 670,
+      "Category": "Apparel",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "KRC_RhinoHelmetTypeC": {
+      "DefName": "KRC_RhinoHelmetTypeC",
+      "CustomName": "R corp rhino helmet (Type C)",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "R Corp Armor",
+      "BasePrice": 670,
+      "Category": "Apparel",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "KRC_RabbitArmor": {
+      "DefName": "KRC_RabbitArmor",
+      "CustomName": "R corp rabbit armor",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "R Corp Armor",
+      "BasePrice": 1465,
+      "Category": "Apparel",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "KRC_ReindeerArmor": {
+      "DefName": "KRC_ReindeerArmor",
+      "CustomName": "R corp reindeer armor",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "R Corp Armor",
+      "BasePrice": 1465,
+      "Category": "Apparel",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "KRC_RhinoArmor": {
+      "DefName": "KRC_RhinoArmor",
+      "CustomName": "R corp rhino armor",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "R Corp Armor",
+      "BasePrice": 1465,
+      "Category": "Apparel",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "KRC_RcTurtleneck": {
+      "DefName": "KRC_RcTurtleneck",
+      "CustomName": "R corp turtleneck",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "R Corp Armor",
+      "BasePrice": 460,
+      "Category": "Apparel",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "KRC_RcLabCoat": {
+      "DefName": "KRC_RcLabCoat",
+      "CustomName": "R corp lab coat",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "R Corp Armor",
+      "BasePrice": 425,
+      "Category": "Apparel",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "KRC_RabbitCaptainHelmet": {
+      "DefName": "KRC_RabbitCaptainHelmet",
+      "CustomName": "R corp rabbit captain helmet",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "R Corp Armor",
+      "BasePrice": 670,
+      "Category": "Apparel",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "KRC_ReindeerCaptainHelmet": {
+      "DefName": "KRC_ReindeerCaptainHelmet",
+      "CustomName": "R corp reindeer captain helmet",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "R Corp Armor",
+      "BasePrice": 670,
+      "Category": "Apparel",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "KRC_RhinoCaptainHelmet": {
+      "DefName": "KRC_RhinoCaptainHelmet",
+      "CustomName": "R corp rhino captain helmet",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "R Corp Armor",
+      "BasePrice": 670,
+      "Category": "Apparel",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "KRC_RabbitCaptainArmor": {
+      "DefName": "KRC_RabbitCaptainArmor",
+      "CustomName": "R corp rabbit captain armor",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "R Corp Armor",
+      "BasePrice": 1465,
+      "Category": "Apparel",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "KRC_ReindeerCaptainArmor": {
+      "DefName": "KRC_ReindeerCaptainArmor",
+      "CustomName": "R corp reindeer captain armor",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "R Corp Armor",
+      "BasePrice": 1465,
+      "Category": "Apparel",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "KRC_RhinoCaptainArmor": {
+      "DefName": "KRC_RhinoCaptainArmor",
+      "CustomName": "R corp rhino captain armor",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "R Corp Armor",
+      "BasePrice": 1465,
+      "Category": "Apparel",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "KRC_CommanderBeret": {
+      "DefName": "KRC_CommanderBeret",
+      "CustomName": "R corp commander beret",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "R Corp Armor",
+      "BasePrice": 670,
+      "Category": "Apparel",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "KRC_CommanderCoat": {
+      "DefName": "KRC_CommanderCoat",
+      "CustomName": "R corp commander coat",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "R Corp Armor",
+      "BasePrice": 715,
+      "Category": "Apparel",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "KRC_CommanderOvercoat": {
+      "DefName": "KRC_CommanderOvercoat",
+      "CustomName": "R corp commander overcoat",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "R Corp Armor",
+      "BasePrice": 715,
+      "Category": "Apparel",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "KRC_ReindeerAntlerA": {
+      "DefName": "KRC_ReindeerAntlerA",
+      "CustomName": "R corp reindeer antlers (Type A)",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "R Corp Armor",
+      "BasePrice": 490,
+      "Category": "Apparel",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "KRC_ReindeerAntlerB": {
+      "DefName": "KRC_ReindeerAntlerB",
+      "CustomName": "R corp reindeer antlers (Type B)",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "R Corp Armor",
+      "BasePrice": 490,
+      "Category": "Apparel",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "KRC_RabbitGun": {
+      "DefName": "KRC_RabbitGun",
+      "CustomName": "Rabbit rifle",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "R Corp Weapons",
+      "BasePrice": 660,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "KRC_RabbitKnife": {
+      "DefName": "KRC_RabbitKnife",
+      "CustomName": "R Corp Rabbit knife",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "R Corp Weapons",
+      "BasePrice": 1800,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "KRC_NikolaiSword": {
+      "DefName": "KRC_NikolaiSword",
+      "CustomName": "R Corp Commander sword",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "R Corp Weapons",
+      "BasePrice": 1800,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "KRC_RhinoWristblade": {
+      "DefName": "KRC_RhinoWristblade",
+      "CustomName": "R Corp Rhino wristblade",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "R Corp Weapons",
+      "BasePrice": 1800,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "KRC_RhinoHammer": {
+      "DefName": "KRC_RhinoHammer",
+      "CustomName": "R Corp Rhino hammer",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "R Corp Weapons",
+      "BasePrice": 1800,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "KRC_MaximHammer": {
+      "DefName": "KRC_MaximHammer",
+      "CustomName": "R Corp Rhino captain's hammer",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "R Corp Weapons",
+      "BasePrice": 1800,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "KRC_ReindeerStaff": {
+      "DefName": "KRC_ReindeerStaff",
+      "CustomName": "R Corp 4th pack reindeer staff",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "R Corp Weapons",
+      "BasePrice": 1800,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "KRC_RudolphStaff": {
+      "DefName": "KRC_RudolphStaff",
+      "CustomName": "R Corp 4th pack reindeer captain staff",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "R Corp Weapons",
+      "BasePrice": 1800,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "KAL_UdjatTacMask": {
+      "DefName": "KAL_UdjatTacMask",
+      "CustomName": "Udjat tactical mask",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "Udjat/LCA Vanguard Equipment",
+      "BasePrice": 380,
+      "Category": "Apparel",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "KAL_UdjatHelmet": {
+      "DefName": "KAL_UdjatHelmet",
+      "CustomName": "Udjat helmet",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "Udjat/LCA Vanguard Equipment",
+      "BasePrice": 580,
+      "Category": "Apparel",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "KAL_UdjatHelmetLeader": {
+      "DefName": "KAL_UdjatHelmetLeader",
+      "CustomName": "Udjat team leader helmet",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "Udjat/LCA Vanguard Equipment",
+      "BasePrice": 580,
+      "Category": "Apparel",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "KAL_UdjatArmor": {
+      "DefName": "KAL_UdjatArmor",
+      "CustomName": "Udjat team leader armor robe",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "Udjat/LCA Vanguard Equipment",
+      "BasePrice": 1700,
+      "Category": "Apparel",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "KAL_UdjatArmorBasic": {
+      "DefName": "KAL_UdjatArmorBasic",
+      "CustomName": "Udjat armor robe",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "Udjat/LCA Vanguard Equipment",
+      "BasePrice": 1700,
+      "Category": "Apparel",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "KAL_Udjat_Rifle": {
+      "DefName": "KAL_Udjat_Rifle",
+      "CustomName": "Udjat team leader rifle",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "Udjat/LCA Vanguard Equipment",
+      "BasePrice": 860,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "KAL_Udjat_RifleBasic": {
+      "DefName": "KAL_Udjat_RifleBasic",
+      "CustomName": "Udjat rifle",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "Udjat/LCA Vanguard Equipment",
+      "BasePrice": 660,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "KAL_Udjat_Khopesh": {
+      "DefName": "KAL_Udjat_Khopesh",
+      "CustomName": "Udjat khopesh",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "Udjat/LCA Vanguard Equipment",
+      "BasePrice": 1800,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "KWC_WcorpCap": {
+      "DefName": "KWC_WcorpCap",
+      "CustomName": "W corp cap",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "W Corp Equipment",
+      "BasePrice": 180,
+      "Category": "Apparel",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "KWC_WcorpShirt": {
+      "DefName": "KWC_WcorpShirt",
+      "CustomName": "W corp shirt",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "W Corp Equipment",
+      "BasePrice": 450,
+      "Category": "Apparel",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "KWC_WcorpPlate": {
+      "DefName": "KWC_WcorpPlate",
+      "CustomName": "W corp chestplate",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "W Corp Equipment",
+      "BasePrice": 1465,
+      "Category": "Apparel",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "KWC_WarpSword": {
+      "DefName": "KWC_WarpSword",
+      "CustomName": "Dimensional Refraction Edge - Type: Blade Mk 7",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "W Corp Equipment",
+      "BasePrice": 1800,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "KWC_WarpPolearm": {
+      "DefName": "KWC_WarpPolearm",
+      "CustomName": "Dimensional Refraction Edge - Type: Polearm Mk 3",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "W Corp Equipment",
+      "BasePrice": 1800,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "KWC_WarpDagger": {
+      "DefName": "KWC_WarpDagger",
+      "CustomName": "Dimensional Refraction Edge - Type: Dagger Mk 2",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "W Corp Equipment",
+      "BasePrice": 1800,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "KWC_WarpAxe": {
+      "DefName": "KWC_WarpAxe",
+      "CustomName": "Dimensional Refraction Edge - Type: Axe Mk 4",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "W Corp Equipment",
+      "BasePrice": 1800,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "KWC_WarpKnife": {
+      "DefName": "KWC_WarpKnife",
+      "CustomName": "Dimensional Refraction Edge - Type: Machete Mk 4",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "W Corp Equipment",
+      "BasePrice": 1800,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "KWC_WarpBaton": {
+      "DefName": "KWC_WarpBaton",
+      "CustomName": "Dimensional Refraction Edge - Type: Baton Mk 1",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "W Corp Equipment",
+      "BasePrice": 1800,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "Mrd_Lca_Weapon_NothingThere_Red": {
+      "DefName": "Mrd_Lca_Weapon_NothingThere_Red",
+      "CustomName": "<color=#FF0000>Mimicry</color>",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "Mrd_LobCorp Anomaly Pack",
+      "BasePrice": 695,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "BX_BloodletterBlade": {
+      "DefName": "BX_BloodletterBlade",
+      "CustomName": "Bloodletter blade",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "Beliar Xenotype",
+      "BasePrice": 1100,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "GS_Blade": {
+      "DefName": "GS_Blade",
+      "CustomName": "High-frequency blade",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "Geist Xenotype",
+      "BasePrice": 1500,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "AG_RuinedHospitalBed": {
+      "DefName": "AG_RuinedHospitalBed",
+      "CustomName": "Ancient hospital bed",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Alpha Genes",
+      "BasePrice": 400,
+      "Category": "Furniture",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "AG_AncientShelf": {
+      "DefName": "AG_AncientShelf",
+      "CustomName": "Ancient shelf",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Alpha Genes",
+      "BasePrice": 4,
+      "Category": "Furniture",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "AG_ForsakenForge": {
+      "DefName": "AG_ForsakenForge",
+      "CustomName": "Forsaken forge",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Alpha Genes",
+      "BasePrice": 215,
+      "Category": "Production",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "AG_Alphapack": {
+      "DefName": "AG_Alphapack",
+      "CustomName": "Alphapack",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Alpha Genes",
+      "BasePrice": 100,
+      "Category": "Misc",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "AG_Mixedpack": {
+      "DefName": "AG_Mixedpack",
+      "CustomName": "Mixedpack",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Alpha Genes",
+      "BasePrice": 100,
+      "Category": "Misc",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "AG_GeneRemover": {
+      "DefName": "AG_GeneRemover",
+      "CustomName": "Gene remover",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": true,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Alpha Genes",
+      "BasePrice": 100,
+      "Category": "Gene tools",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "AG_Endogenefier": {
+      "DefName": "AG_Endogenefier",
+      "CustomName": "Endogenefier",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": true,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Alpha Genes",
+      "BasePrice": 100,
+      "Category": "Gene tools",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "AG_Xenogenefier": {
+      "DefName": "AG_Xenogenefier",
+      "CustomName": "Xenogenefier",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": true,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Alpha Genes",
+      "BasePrice": 100,
+      "Category": "Gene tools",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "AG_XenotypeNullifier": {
+      "DefName": "AG_XenotypeNullifier",
+      "CustomName": "Xenotype nullifier",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": true,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Alpha Genes",
+      "BasePrice": 100,
+      "Category": "Gene tools",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "AG_XenotypeInjector": {
+      "DefName": "AG_XenotypeInjector",
+      "CustomName": "Xenotype injector",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": true,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Alpha Genes",
+      "BasePrice": 100,
+      "Category": "Gene tools",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "AG_GermlineMutator": {
+      "DefName": "AG_GermlineMutator",
+      "CustomName": "Germline mutator",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": true,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Alpha Genes",
+      "BasePrice": 100,
+      "Category": "Gene tools",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "AG_GenepackTweaker": {
+      "DefName": "AG_GenepackTweaker",
+      "CustomName": "Genepack tweaker",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": true,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Alpha Genes",
+      "BasePrice": 100,
+      "Category": "Gene tools",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "AG_GenepackDisruptor": {
+      "DefName": "AG_GenepackDisruptor",
+      "CustomName": "Genepack disruptor",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": true,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Alpha Genes",
+      "BasePrice": 100,
+      "Category": "Gene tools",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "AG_ArchoGeneRemover": {
+      "DefName": "AG_ArchoGeneRemover",
+      "CustomName": "Archotech gene remover",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": true,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Alpha Genes",
+      "BasePrice": 500,
+      "Category": "Gene tools",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "AG_ArchoEndogenefier": {
+      "DefName": "AG_ArchoEndogenefier",
+      "CustomName": "Archotech endogenefier",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": true,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Alpha Genes",
+      "BasePrice": 500,
+      "Category": "Gene tools",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "AG_ArchoXenogenefier": {
+      "DefName": "AG_ArchoXenogenefier",
+      "CustomName": "Archotech xenogenefier",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": true,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Alpha Genes",
+      "BasePrice": 100,
+      "Category": "Gene tools",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "AG_HumanEgg": {
+      "DefName": "AG_HumanEgg",
+      "CustomName": "Human egg (fert.)",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": true,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Alpha Genes",
+      "BasePrice": 100,
+      "Category": "Eggs (fert.)",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "AG_Ultima": {
+      "DefName": "AG_Ultima",
+      "CustomName": "Ultima fabric",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 75,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Alpha Genes",
+      "BasePrice": 2,
+      "Category": "Textiles",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "AG_Forsaken_Hood": {
+      "DefName": "AG_Forsaken_Hood",
+      "CustomName": "Forsaken hood",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "Alpha Genes",
+      "BasePrice": 310,
+      "Category": "Apparel",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "AG_Forsaken_Hood_Child": {
+      "DefName": "AG_Forsaken_Hood_Child",
+      "CustomName": "Forsaken kid hood",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "Alpha Genes",
+      "BasePrice": 172,
+      "Category": "Children's Apparel",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "AG_ForsakenCloak": {
+      "DefName": "AG_ForsakenCloak",
+      "CustomName": "Forsaken cloak",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "Alpha Genes",
+      "BasePrice": 675,
+      "Category": "Apparel",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "AG_ForsakenCloak_Child": {
+      "DefName": "AG_ForsakenCloak_Child",
+      "CustomName": "Forsaken kid cloak",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "Alpha Genes",
+      "BasePrice": 425,
+      "Category": "Children's Apparel",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "AG_ForsakenMarineHelmet": {
+      "DefName": "AG_ForsakenMarineHelmet",
+      "CustomName": "Forsaken helmet",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "Alpha Genes",
+      "BasePrice": 820,
+      "Category": "Apparel",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "AG_ForsakenMarineHelmetPsy": {
+      "DefName": "AG_ForsakenMarineHelmetPsy",
+      "CustomName": "Forsaken psycaster helmet",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "Alpha Genes",
+      "BasePrice": 900,
+      "Category": "Apparel",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "AG_ForsakenMarineArmor": {
+      "DefName": "AG_ForsakenMarineArmor",
+      "CustomName": "Forsaken armor",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "Alpha Genes",
+      "BasePrice": 3515,
+      "Category": "Apparel",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "AG_ForsakenSniper": {
+      "DefName": "AG_ForsakenSniper",
+      "CustomName": "Forsaken sniper rifle",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "Alpha Genes",
+      "BasePrice": 1735,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "AG_ForsakenShotgun": {
+      "DefName": "AG_ForsakenShotgun",
+      "CustomName": "Forsaken shotgun",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "Alpha Genes",
+      "BasePrice": 1775,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "AG_ForsakenAssaultRifle": {
+      "DefName": "AG_ForsakenAssaultRifle",
+      "CustomName": "Forsaken assault rifle",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "Alpha Genes",
+      "BasePrice": 1905,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "AG_ForsakenLongBlade": {
+      "DefName": "AG_ForsakenLongBlade",
+      "CustomName": "Forsaken long blade",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "Alpha Genes",
+      "BasePrice": 1020,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "AG_ForsakenBattleAxe": {
+      "DefName": "AG_ForsakenBattleAxe",
+      "CustomName": "Forsaken battle axe",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "Alpha Genes",
+      "BasePrice": 1020,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "AG_ForsakenBulkSword": {
+      "DefName": "AG_ForsakenBulkSword",
+      "CustomName": "Forsaken bulk sword",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "Alpha Genes",
+      "BasePrice": 560,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "AG_ForsakenSpear": {
+      "DefName": "AG_ForsakenSpear",
+      "CustomName": "Forsaken spear",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "Alpha Genes",
+      "BasePrice": 215,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "AG_ForsakenBow": {
+      "DefName": "AG_ForsakenBow",
+      "CustomName": "Forsaken bow",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "Alpha Genes",
+      "BasePrice": 125,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "AG_ForsakenHydra": {
+      "DefName": "AG_ForsakenHydra",
+      "CustomName": "Forsaken black hydra",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "Alpha Genes",
+      "BasePrice": 1150,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "GS_Grail": {
+      "DefName": "GS_Grail",
+      "CustomName": "Grail",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 10,
+      "LimitMode": "OneStack",
+      "IsUsable": true,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Nephilim Xenotype Reborn",
+      "BasePrice": 5000,
+      "Category": "Artifacts",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "GS_GracePack_Medieval": {
+      "DefName": "GS_GracePack_Medieval",
+      "CustomName": "Grace Vial",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 20,
+      "LimitMode": "OneStack",
+      "IsUsable": true,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Nephilim Xenotype Reborn",
+      "BasePrice": 22,
+      "Category": "Foods",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "GS_Lightbringer": {
+      "DefName": "GS_Lightbringer",
+      "CustomName": "Lightforged Blade",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "Nephilim Xenotype Reborn",
+      "BasePrice": 2400,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "GS_Stelladust": {
+      "DefName": "GS_Stelladust",
+      "CustomName": "Stelladust",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 75,
+      "LimitMode": "OneStack",
+      "IsUsable": true,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Nephilim Xenotype Reborn",
+      "BasePrice": 2,
+      "Category": "Plant matter",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "Petrikin_TracerJacket": {
+      "DefName": "Petrikin_TracerJacket",
+      "CustomName": "Tracer jacket",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "Pesky's Petrikin Xenotype",
+      "BasePrice": 210,
+      "Category": "Apparel",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "Neutroshine": {
+      "DefName": "Neutroshine",
+      "CustomName": "Neutroshine",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 25,
+      "LimitMode": "OneStack",
+      "IsUsable": true,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "Rimsenal Xenotype Pack - Harana",
+      "BasePrice": 10,
+      "Category": "Drugs",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "Meat_LC_SandbagRace": {
+      "DefName": "Meat_LC_SandbagRace",
+      "CustomName": "Sandbag meat",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 75,
+      "LimitMode": "OneStack",
+      "IsUsable": true,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "LimbusCompany 异常框架",
+      "BasePrice": 2,
+      "Category": "Meat",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": false
+    },
+    "Meat_CensoredChild_Race": {
+      "DefName": "Meat_CensoredChild_Race",
+      "CustomName": "CENSORED_CHILD meat",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 75,
+      "LimitMode": "OneStack",
+      "IsUsable": true,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Lobotomy Corp EGO Weapons",
+      "BasePrice": 2,
+      "Category": "Meat",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "LCB_Knife": {
+      "DefName": "LCB_Knife",
+      "CustomName": "LCB Knife",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "Rimbus Company-LCB Weapons",
+      "BasePrice": 200,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "LCB_Zweihander": {
+      "DefName": "LCB_Zweihander",
+      "CustomName": "LCB Zweihander",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "Rimbus Company-LCB Weapons",
+      "BasePrice": 400,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "LCB_Spear": {
+      "DefName": "LCB_Spear",
+      "CustomName": "LCB Spear",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "Rimbus Company-LCB Weapons",
+      "BasePrice": 400,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "LCB_Katana": {
+      "DefName": "LCB_Katana",
+      "CustomName": "LCB Katana",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "Rimbus Company-LCB Weapons",
+      "BasePrice": 400,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "LCB_Glaive": {
+      "DefName": "LCB_Glaive",
+      "CustomName": "LCB Glaive",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "Rimbus Company-LCB Weapons",
+      "BasePrice": 400,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "LCB_Knuckle": {
+      "DefName": "LCB_Knuckle",
+      "CustomName": "LCB Knuckle",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "Rimbus Company-LCB Weapons",
+      "BasePrice": 300,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "LCB_Bat": {
+      "DefName": "LCB_Bat",
+      "CustomName": "LCB Bat",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "Rimbus Company-LCB Weapons",
+      "BasePrice": 400,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "LCB_Mace": {
+      "DefName": "LCB_Mace",
+      "CustomName": "LCB Mace",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "Rimbus Company-LCB Weapons",
+      "BasePrice": 300,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "LCB_Axe": {
+      "DefName": "LCB_Axe",
+      "CustomName": "LCB Axe",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "Rimbus Company-LCB Weapons",
+      "BasePrice": 300,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "LCB_Broadax": {
+      "DefName": "LCB_Broadax",
+      "CustomName": "LCB Broadax",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "Rimbus Company-LCB Weapons",
+      "BasePrice": 400,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "LCB_Sabre": {
+      "DefName": "LCB_Sabre",
+      "CustomName": "LCB Sabre",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "Rimbus Company-LCB Weapons",
+      "BasePrice": 300,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "LCB_BeetleArm": {
+      "DefName": "LCB_BeetleArm",
+      "CustomName": "LCB BeetleArm",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "Rimbus Company-LCB Weapons",
+      "BasePrice": 400,
+      "Category": "Weapon",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "Seti_Trinket_Antidote": {
+      "DefName": "Seti_Trinket_Antidote",
+      "CustomName": "Imperfect antidote",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "Bundle of Trinkets",
+      "BasePrice": 2500,
+      "Category": "Apparel",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "Seti_Trinket_Commendation": {
+      "DefName": "Seti_Trinket_Commendation",
+      "CustomName": "Undeserved commendation",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "Bundle of Trinkets",
+      "BasePrice": 2500,
+      "Category": "Apparel",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "Seti_Trinket_Compass": {
+      "DefName": "Seti_Trinket_Compass",
+      "CustomName": "Nautical compass",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "Bundle of Trinkets",
+      "BasePrice": 2500,
+      "Category": "Apparel",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "Seti_Trinket_Intent": {
+      "DefName": "Seti_Trinket_Intent",
+      "CustomName": "Cruel intent",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "Bundle of Trinkets",
+      "BasePrice": 2500,
+      "Category": "Apparel",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "Seti_Trinket_Experiment": {
+      "DefName": "Seti_Trinket_Experiment",
+      "CustomName": "Early experiment",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "Bundle of Trinkets",
+      "BasePrice": 2500,
+      "Category": "Apparel",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "Seti_Trinket_WolfFang": {
+      "DefName": "Seti_Trinket_WolfFang",
+      "CustomName": "Wolf's fang",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "Bundle of Trinkets",
+      "BasePrice": 2500,
+      "Category": "Apparel",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "Seti_Trinket_Flower": {
+      "DefName": "Seti_Trinket_Flower",
+      "CustomName": "Simple flower",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "Bundle of Trinkets",
+      "BasePrice": 2500,
+      "Category": "Apparel",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "Seti_Trinket_IconofLight": {
+      "DefName": "Seti_Trinket_IconofLight",
+      "CustomName": "Icon of light",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "Bundle of Trinkets",
+      "BasePrice": 2500,
+      "Category": "Apparel",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "Seti_Trinket_Locket": {
+      "DefName": "Seti_Trinket_Locket",
+      "CustomName": "Tormenting locket",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "Bundle of Trinkets",
+      "BasePrice": 2500,
+      "Category": "Apparel",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "Seti_Trinket_Pride": {
+      "DefName": "Seti_Trinket_Pride",
+      "CustomName": "Price of pride",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "Bundle of Trinkets",
+      "BasePrice": 2500,
+      "Category": "Apparel",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "Seti_Trinket_RoyalSummons": {
+      "DefName": "Seti_Trinket_RoyalSummons",
+      "CustomName": "Royal summons",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "Bundle of Trinkets",
+      "BasePrice": 2500,
+      "Category": "Apparel",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "Seti_Trinket_Sphere": {
+      "DefName": "Seti_Trinket_Sphere",
+      "CustomName": "Seeing sphere",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "Bundle of Trinkets",
+      "BasePrice": 2500,
+      "Category": "Apparel",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "Seti_Trinket_Temptation": {
+      "DefName": "Seti_Trinket_Temptation",
+      "CustomName": "Temptation",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "Bundle of Trinkets",
+      "BasePrice": 2500,
+      "Category": "Apparel",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "Seti_Trinket_MedTextBook": {
+      "DefName": "Seti_Trinket_MedTextBook",
+      "CustomName": "Annotated textbook",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "Bundle of Trinkets",
+      "BasePrice": 2500,
+      "Category": "Apparel",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "Seti_Trinket_Ward": {
+      "DefName": "Seti_Trinket_Ward",
+      "CustomName": "Mortal ward",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "Bundle of Trinkets",
+      "BasePrice": 2500,
+      "Category": "Apparel",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "Seti_Trinket_Watch": {
+      "DefName": "Seti_Trinket_Watch",
+      "CustomName": "Pversprang watch",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "Bundle of Trinkets",
+      "BasePrice": 2500,
+      "Category": "Apparel",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "ArcheryTarget": {
+      "DefName": "ArcheryTarget",
+      "CustomName": "Archery target",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Misc. Training",
+      "BasePrice": 149,
+      "Category": "Recreation",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "ShootingRangeTarget": {
+      "DefName": "ShootingRangeTarget",
+      "CustomName": "Shooting target",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Misc. Training",
+      "BasePrice": 195,
+      "Category": "Recreation",
+      "Enabled": true,
+      "AllowForMaterial": true,
+      "modactive": true
+    },
+    "MartialArtsTarget": {
+      "DefName": "MartialArtsTarget",
+      "CustomName": "Martial arts target",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Misc. Training",
+      "BasePrice": 150,
+      "Category": "Recreation",
       "Enabled": true,
       "AllowForMaterial": true,
       "modactive": true

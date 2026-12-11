@@ -98,7 +98,7 @@
   "BloodRain": {
     "DefName": "BloodRain",
     "Label": "blood rain",
-    "Description": "Anyone exposed to the blood rain for long enough will be driven into a berserk rage. Certain traits and psychic sensitivity influence the berserk effect.",
+    "Description": "Anyone exposed to the blood rain for long enough will be driven into a berserk rage. Certain traits and psychic sensitivity influence the berserk effect.\n\n<i><color=#66E0E4FF>Anomaly</color></i>",
     "BaseCost": 600,
     "KarmaType": "Doom",
     "EventCap": 3,
@@ -110,7 +110,7 @@
   "Windy": {
     "DefName": "Windy",
     "Label": "windy",
-    "Description": "Strong winds reduce movement speed.",
+    "Description": "Strong winds reduce movement speed.\n\n<i><color=#66E0E4FF>Odyssey</color></i>",
     "BaseCost": 175,
     "KarmaType": "Neutral",
     "EventCap": 3,
@@ -122,7 +122,7 @@
   "ToxRain": {
     "DefName": "ToxRain",
     "Label": "tox rain",
-    "Description": "Tox rain makes creatures sick with toxic buildup. It also reduces the accuracy of ranged weapons, extinguishes fire, and slows people down.",
+    "Description": "Tox rain makes creatures sick with toxic buildup. It also reduces the accuracy of ranged weapons, extinguishes fire, and slows people down.\n\n<i><color=#66E0E4FF>Odyssey</color></i>",
     "BaseCost": 600,
     "KarmaType": "Doom",
     "EventCap": 3,
@@ -134,7 +134,7 @@
   "Sandstorm": {
     "DefName": "Sandstorm",
     "Label": "sandstorm",
-    "Description": "Sandstorms reduce the accuracy of ranged weapons, slow people down, and get sand everywhere.",
+    "Description": "Sandstorms reduce the accuracy of ranged weapons, slow people down, and get sand everywhere.\n\n<i><color=#66E0E4FF>Odyssey</color></i>",
     "BaseCost": 300,
     "KarmaType": "Bad",
     "EventCap": 3,
@@ -146,7 +146,7 @@
   "BlindFog": {
     "DefName": "BlindFog",
     "Label": "blind fog",
-    "Description": "A heavy fog that reduces the accuracy of ranged weapons, as well as their maximum range.",
+    "Description": "A heavy fog that reduces the accuracy of ranged weapons, as well as their maximum range.\n\n<i><color=#66E0E4FF>Odyssey</color></i>",
     "BaseCost": 150,
     "KarmaType": "Neutral",
     "EventCap": 3,
@@ -158,7 +158,7 @@
   "Overcast": {
     "DefName": "Overcast",
     "Label": "overcast",
-    "Description": "Thick clouds obscure the sky, reducing light levels.",
+    "Description": "Thick clouds obscure the sky, reducing light levels.\n\n<i><color=#66E0E4FF>Odyssey</color></i>",
     "BaseCost": 175,
     "KarmaType": "Neutral",
     "EventCap": 3,
@@ -170,7 +170,7 @@
   "Blizzard": {
     "DefName": "Blizzard",
     "Label": "blizzard",
-    "Description": "Snow reduces the accuracy of ranged weapons, extinguishes fire, and slows people down.",
+    "Description": "Snow reduces the accuracy of ranged weapons, extinguishes fire, and slows people down.\n\n<i><color=#66E0E4FF>Odyssey</color></i>",
     "BaseCost": 300,
     "KarmaType": "Bad",
     "EventCap": 3,
@@ -182,7 +182,7 @@
   "TorrentialRain": {
     "DefName": "TorrentialRain",
     "Label": "torrential rain",
-    "Description": "Torrential rain causes flooding. It also reduces the accuracy of ranged weapons, extinguishes fire, and slows people down.",
+    "Description": "Torrential rain causes flooding. It also reduces the accuracy of ranged weapons, extinguishes fire, and slows people down.\n\n<i><color=#66E0E4FF>Odyssey</color></i>",
     "BaseCost": 300,
     "KarmaType": "Bad",
     "EventCap": 3,
@@ -194,7 +194,7 @@
   "VPE_Hurricane": {
     "DefName": "VPE_Hurricane",
     "Label": "hurricane",
-    "Description": "Extreme wind will cause a slowdown to everyone not under the roof.",
+    "Description": "Extreme wind will cause a slowdown to everyone not under the roof.\n\n<i><color=#66E0E4FF>Vanilla Psycasts Expanded</color></i>",
     "BaseCost": 300,
     "KarmaType": "Bad",
     "EventCap": 3,
@@ -206,7 +206,7 @@
   "VEE_Whiteout": {
     "DefName": "VEE_Whiteout",
     "Label": "whiteout",
-    "Description": "Heavy, chilling snow that severely reduces the accuracy of ranged weapons, extinguishes fire and slows people down.",
+    "Description": "Heavy, chilling snow that severely reduces the accuracy of ranged weapons, extinguishes fire and slows people down.\n\n<i><color=#66E0E4FF>Vanilla Events Expanded</color></i>",
     "BaseCost": 175,
     "KarmaType": "Neutral",
     "EventCap": 3,
@@ -218,7 +218,7 @@
   "VEE_Swelter": {
     "DefName": "VEE_Swelter",
     "Label": "swelter",
-    "Description": "An unnatural, oppressive heat.",
+    "Description": "An unnatural, oppressive heat.\n\n<i><color=#66E0E4FF>Vanilla Events Expanded</color></i>",
     "BaseCost": 175,
     "KarmaType": "Neutral",
     "EventCap": 3,
@@ -230,7 +230,7 @@
   "VEE_Inferno": {
     "DefName": "VEE_Inferno",
     "Label": "inferno",
-    "Description": "A catastrophic, unnatural, oppressive heat.",
+    "Description": "A catastrophic, unnatural, oppressive heat.\n\n<i><color=#66E0E4FF>Vanilla Events Expanded</color></i>",
     "BaseCost": 175,
     "KarmaType": "Neutral",
     "EventCap": 3,
@@ -242,7 +242,7 @@
   "VEE_PsychicRain": {
     "DefName": "VEE_PsychicRain",
     "Label": "psychic rain",
-    "Description": "A seemingly supernatural rain that alters the very composition of time. Any person or creature not under a roof will age significantly faster.",
+    "Description": "A seemingly supernatural rain that alters the very composition of time. Any person or creature not under a roof will age significantly faster.\n\n<i><color=#66E0E4FF>Vanilla Events Expanded</color></i>",
     "BaseCost": 150,
     "KarmaType": "Neutral",
     "EventCap": 3,
@@ -254,7 +254,7 @@
   "VEE_LongNight": {
     "DefName": "VEE_LongNight",
     "Label": "long night",
-    "Description": "A catastrophic celestial eclipse that blankets the world in an endless, freezing twilight, forcing the world to adapt to artificial light and increased psychic sensitivity as nocturnal predators and subterranean threats emerge in the darkness.",
+    "Description": "A catastrophic celestial eclipse that blankets the world in an endless, freezing twilight, forcing the world to adapt to artificial light and increased psychic sensitivity as nocturnal predators and subterranean threats emerge in the darkness.\n\n<i><color=#66E0E4FF>Vanilla Events Expanded</color></i>",
     "BaseCost": 175,
     "KarmaType": "Neutral",
     "EventCap": 3,
@@ -266,7 +266,7 @@
   "VPE_RadioactiveFog": {
     "DefName": "VPE_RadioactiveFog",
     "Label": "radioactive fog",
-    "Description": "A Nuclear reactor's meltdown has freed a cloud of radioactive material. This fog will hinder ranged attacks until it dissipates.",
+    "Description": "A Nuclear reactor's meltdown has freed a cloud of radioactive material. This fog will hinder ranged attacks until it dissipates.\n\n<i><color=#66E0E4FF>Vanilla Furniture Expanded - Power</color></i>",
     "BaseCost": 150,
     "KarmaType": "Neutral",
     "EventCap": 3,
@@ -278,7 +278,7 @@
   "VEE_FertileRains": {
     "DefName": "VEE_FertileRains",
     "Label": "fertile rain",
-    "Description": "Unusually nutrient-rich rainfall is sweeping across the region, boosting plant growth for its duration.",
+    "Description": "Unusually nutrient-rich rainfall is sweeping across the region, boosting plant growth for its duration.\n\n<i><color=#66E0E4FF>Vanilla Landmarks Expanded</color></i>",
     "BaseCost": 150,
     "KarmaType": "Neutral",
     "EventCap": 3,
@@ -290,7 +290,7 @@
   "VEE_DustStorm": {
     "DefName": "VEE_DustStorm",
     "Label": "dust storm",
-    "Description": "A choking wall of wind-driven dust sweeps across the land, reducing visibility, slowing movement, and scouring anything left exposed.",
+    "Description": "A choking wall of wind-driven dust sweeps across the land, reducing visibility, slowing movement, and scouring anything left exposed.\n\n<i><color=#66E0E4FF>Vanilla Landmarks Expanded</color></i>",
     "BaseCost": 300,
     "KarmaType": "Bad",
     "EventCap": 3,

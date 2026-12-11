@@ -1,7 +1,13 @@
 {
-  "exportedAt": "2026-12-09T15:04:37.8342921Z",
-  "totalActiveMods": 119,
+  "exportedAt": "2026-12-11T16:09:11.8634444Z",
+  "totalActiveMods": 136,
   "mods": [
+    {
+      "author": "Captolamia",
+      "name": "[CAP] RICS Storyteller",
+      "steamId": "3794174734",
+      "version": "1.2.0"
+    },
     {
       "author": "Captolamia",
       "name": "[CAP] Rimworld Interactive Chat Service",
@@ -36,6 +42,12 @@
       "author": "金兔子拉面",
       "name": "AFU男士发型_Men's hairstyles",
       "steamId": "2072106893",
+      "version": null
+    },
+    {
+      "author": "Soaringcrowz",
+      "name": "Allow Tool（1.7 Continue）",
+      "steamId": "3852298504",
       "version": null
     },
     {
@@ -123,16 +135,22 @@
       "version": null
     },
     {
+      "author": "Lucius",
+      "name": "Big and small facial animation",
+      "steamId": "3829904612",
+      "version": null
+    },
+    {
       "author": "Ludeon Studios",
       "name": "Biotech",
       "steamId": null,
       "version": null
     },
     {
-      "author": "Andreas Pardeike",
-      "name": "Camera+",
-      "steamId": "867467808",
-      "version": "3.4.9.0"
+      "author": "Seti",
+      "name": "Bundle of Trinkets",
+      "steamId": "3592047709",
+      "version": null
     },
     {
       "author": "avilmask",
@@ -174,6 +192,18 @@
       "author": "Erin",
       "name": "Erin's Hairstyles - Redux",
       "steamId": "2361911135",
+      "version": null
+    },
+    {
+      "author": "astryl",
+      "name": "Facial Animation Performance Patch",
+      "steamId": "3790129900",
+      "version": null
+    },
+    {
+      "author": "Stoneman",
+      "name": "Free-ish Will",
+      "steamId": "3635076848",
       "version": null
     },
     {
@@ -219,15 +249,27 @@
       "version": null
     },
     {
-      "author": "UnlimitedHugs",
-      "name": "HugsLib",
-      "steamId": "818773962",
+      "author": "Soaringcrowz",
+      "name": "HugsLib（1.7 Continue）",
+      "steamId": "3852299405",
+      "version": null
+    },
+    {
+      "author": "Sakura_TA",
+      "name": "Ideo Tick Optimization",
+      "steamId": "3692498711",
       "version": null
     },
     {
       "author": "Ludeon Studios",
       "name": "Ideology",
       "steamId": null,
+      "version": null
+    },
+    {
+      "author": "Keshash",
+      "name": "Injury Texture Variety",
+      "steamId": "3561610873",
       "version": null
     },
     {
@@ -297,12 +339,6 @@
       "version": null
     },
     {
-      "author": "wx78",
-      "name": "LimbusCompany 异常框架",
-      "steamId": "3849546763",
-      "version": null
-    },
-    {
       "author": "Player",
       "name": "Lobotomy Corp EGO Weapons",
       "steamId": "3767446802",
@@ -325,6 +361,12 @@
       "name": "Milky Way",
       "steamId": "3773448562",
       "version": null
+    },
+    {
+      "author": "Haplo",
+      "name": "Misc. Training",
+      "steamId": "717575199",
+      "version": "1.7.5"
     },
     {
       "author": "ViralReaction",
@@ -351,6 +393,18 @@
       "version": null
     },
     {
+      "author": "Oblitus",
+      "name": "My Little Planet",
+      "steamId": "1117406550",
+      "version": null
+    },
+    {
+      "author": "Veterano",
+      "name": "Mythic Ages: Megafauna Bestiary",
+      "steamId": "3537788184",
+      "version": "1.1.7"
+    },
+    {
       "author": "Sovereign, Elseud, DetVisor, Visandar, Alite",
       "name": "Nephilim Xenotype Reborn",
       "steamId": "3542508261",
@@ -369,6 +423,12 @@
       "version": null
     },
     {
+      "author": "Andromeda",
+      "name": "Nice Inventory Tab",
+      "steamId": "3609897594",
+      "version": null
+    },
+    {
       "author": "Ludeon Studios",
       "name": "Odyssey",
       "steamId": null,
@@ -378,6 +438,12 @@
       "author": "Arkymn",
       "name": "Performance - Slower Pawn Tick Rate",
       "steamId": "3524116050",
+      "version": null
+    },
+    {
+      "author": "Arkymn",
+      "name": "Performance Esmolas",
+      "steamId": "3676343434",
       "version": null
     },
     {
@@ -441,6 +507,12 @@
       "version": null
     },
     {
+      "author": "Kronos",
+      "name": "Rimbus Company-LCB Weapons",
+      "steamId": "3207545256",
+      "version": null
+    },
+    {
       "author": "Font",
       "name": "Rimesis",
       "steamId": "3767949538",
@@ -483,6 +555,18 @@
       "version": null
     },
     {
+      "author": "Mlie",
+      "name": "Show Me Your Hands",
+      "steamId": "2475965842",
+      "version": "1.7.3"
+    },
+    {
+      "author": "ray1203",
+      "name": "SimpleCameraSetting",
+      "steamId": "3232415388",
+      "version": null
+    },
+    {
       "author": "Shapto",
       "name": "Singularity Framework",
       "steamId": "3816043922",
@@ -510,6 +594,12 @@
       "author": "Goji",
       "name": "The Sims Traits",
       "steamId": "3604588393",
+      "version": null
+    },
+    {
+      "author": "jaeger972",
+      "name": "Turret Performance Tweaks",
+      "steamId": "3621644930",
       "version": null
     },
     {
@@ -621,6 +711,12 @@
       "version": null
     },
     {
+      "author": "Neronix17",
+      "name": "Vanilla Hair Retextured",
+      "steamId": "2748834409",
+      "version": null
+    },
+    {
       "author": "Oskar Potocki,  Sarg Bjornson,  Chowder",
       "name": "Vanilla Ideology Expanded - Memes and Structures",
       "steamId": "2636329500",
@@ -693,6 +789,12 @@
       "version": null
     },
     {
+      "author": "Epicguru (James B)",
+      "name": "What's That Mod",
+      "steamId": "2258431182",
+      "version": null
+    },
+    {
       "author": "Tixiv",
       "name": "Who shot my leg off?",
       "steamId": "3491552121",
@@ -712,8 +814,8 @@
     },
     {
       "author": "YAYO,  Soky",
-      "name": "Yayo's Animation (Continued)",
-      "steamId": "2877292196",
+      "name": "Yayo Animation 1.7 + Tick Fix",
+      "steamId": "3821140192",
       "version": null
     }
   ]
