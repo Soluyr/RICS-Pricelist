@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-12-11T16:09:11.8634444Z",
-  "totalActiveMods": 136,
+  "exportedAt": "2026-12-12T11:26:04.8797077Z",
+  "totalActiveMods": 138,
   "mods": [
     {
       "author": "Captolamia",
@@ -24,6 +24,12 @@
       "author": "seobongzu",
       "name": "[sbz] Neat Storage",
       "steamId": "3416243474",
+      "version": null
+    },
+    {
+      "author": "Torann",
+      "name": "A RimWorld of Magic",
+      "steamId": "1201382956",
       "version": null
     },
     {
@@ -279,15 +285,21 @@
       "version": null
     },
     {
-      "author": "Jelly Creative",
-      "name": "ISEKAI RPG LEVELING",
-      "steamId": "3657580708",
-      "version": "1.2.1"
+      "author": "Zaljerem",
+      "name": "JecsLite - A RimWorld of Magic",
+      "steamId": "3312959701",
+      "version": "1.0.6"
     },
     {
       "author": "Fan",
       "name": "Lævateinn (Limbus Company)",
       "steamId": "3845698680",
+      "version": null
+    },
+    {
+      "author": "Jsin0",
+      "name": "Lagless Lamps - C#",
+      "steamId": "3467878826",
       "version": null
     },
     {

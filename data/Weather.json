@@ -298,5 +298,29 @@
     "ModSource": "Vanilla Landmarks Expanded",
     "modactive": true,
     "Version": 2
+  },
+  "TM_HealingRainWD": {
+    "DefName": "TM_HealingRainWD",
+    "Label": "healing rain",
+    "Description": "A gentle rain with healing properties. Any creature exposed to healing rain will slowly regenerate their wounds.\n\n<i><color=#66E0E4FF>A RimWorld of Magic</color></i>",
+    "BaseCost": 150,
+    "KarmaType": "Neutral",
+    "EventCap": 3,
+    "Enabled": false,
+    "ModSource": "A RimWorld of Magic",
+    "modactive": true,
+    "Version": 2
+  },
+  "TM_HailstormWD": {
+    "DefName": "TM_HailstormWD",
+    "Label": "hail storm",
+    "Description": "A fierce hailstorm that sheets swathes of land in deadly waves of ice. Movement and accuracy are severely hampered.\n\n<i><color=#66E0E4FF>A RimWorld of Magic</color></i>",
+    "BaseCost": 300,
+    "KarmaType": "Bad",
+    "EventCap": 3,
+    "Enabled": false,
+    "ModSource": "A RimWorld of Magic",
+    "modactive": true,
+    "Version": 2
   }
 }
