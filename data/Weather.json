@@ -102,7 +102,7 @@
     "BaseCost": 600,
     "KarmaType": "Doom",
     "EventCap": 3,
-    "Enabled": false,
+    "Enabled": true,
     "ModSource": "Anomaly",
     "modactive": true,
     "Version": 2
@@ -198,7 +198,7 @@
     "BaseCost": 300,
     "KarmaType": "Bad",
     "EventCap": 3,
-    "Enabled": false,
+    "Enabled": true,
     "ModSource": "Vanilla Psycasts Expanded",
     "modactive": true,
     "Version": 2
@@ -210,7 +210,7 @@
     "BaseCost": 175,
     "KarmaType": "Neutral",
     "EventCap": 3,
-    "Enabled": false,
+    "Enabled": true,
     "ModSource": "Vanilla Events Expanded",
     "modactive": true,
     "Version": 2
@@ -222,7 +222,7 @@
     "BaseCost": 175,
     "KarmaType": "Neutral",
     "EventCap": 3,
-    "Enabled": false,
+    "Enabled": true,
     "ModSource": "Vanilla Events Expanded",
     "modactive": true,
     "Version": 2
@@ -234,7 +234,7 @@
     "BaseCost": 175,
     "KarmaType": "Neutral",
     "EventCap": 3,
-    "Enabled": false,
+    "Enabled": true,
     "ModSource": "Vanilla Events Expanded",
     "modactive": true,
     "Version": 2
@@ -246,7 +246,7 @@
     "BaseCost": 150,
     "KarmaType": "Neutral",
     "EventCap": 3,
-    "Enabled": false,
+    "Enabled": true,
     "ModSource": "Vanilla Events Expanded",
     "modactive": true,
     "Version": 2
@@ -258,7 +258,7 @@
     "BaseCost": 175,
     "KarmaType": "Neutral",
     "EventCap": 3,
-    "Enabled": false,
+    "Enabled": true,
     "ModSource": "Vanilla Events Expanded",
     "modactive": true,
     "Version": 2
@@ -270,7 +270,7 @@
     "BaseCost": 150,
     "KarmaType": "Neutral",
     "EventCap": 3,
-    "Enabled": false,
+    "Enabled": true,
     "ModSource": "Vanilla Furniture Expanded - Power",
     "modactive": true,
     "Version": 2
@@ -282,7 +282,7 @@
     "BaseCost": 150,
     "KarmaType": "Neutral",
     "EventCap": 3,
-    "Enabled": false,
+    "Enabled": true,
     "ModSource": "Vanilla Landmarks Expanded",
     "modactive": true,
     "Version": 2
@@ -294,7 +294,7 @@
     "BaseCost": 300,
     "KarmaType": "Bad",
     "EventCap": 3,
-    "Enabled": false,
+    "Enabled": true,
     "ModSource": "Vanilla Landmarks Expanded",
     "modactive": true,
     "Version": 2
@@ -306,7 +306,7 @@
     "BaseCost": 150,
     "KarmaType": "Neutral",
     "EventCap": 3,
-    "Enabled": false,
+    "Enabled": true,
     "ModSource": "A RimWorld of Magic",
     "modactive": true,
     "Version": 2
@@ -318,7 +318,7 @@
     "BaseCost": 300,
     "KarmaType": "Bad",
     "EventCap": 3,
-    "Enabled": false,
+    "Enabled": true,
     "ModSource": "A RimWorld of Magic",
     "modactive": true,
     "Version": 2

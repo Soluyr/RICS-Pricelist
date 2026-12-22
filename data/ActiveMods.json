@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-12-12T11:26:04.8797077Z",
-  "totalActiveMods": 138,
+  "exportedAt": "2026-12-22T15:34:52.7700264Z",
+  "totalActiveMods": 159,
   "mods": [
     {
       "author": "Captolamia",
@@ -153,10 +153,28 @@
       "version": null
     },
     {
+      "author": "Shapto",
+      "name": "Bloodfiends",
+      "steamId": "3832504734",
+      "version": null
+    },
+    {
       "author": "Seti",
       "name": "Bundle of Trinkets",
       "steamId": "3592047709",
       "version": null
+    },
+    {
+      "author": "Andreas Pardeike",
+      "name": "Camera+",
+      "steamId": "867467808",
+      "version": "3.4.10.0"
+    },
+    {
+      "author": "void",
+      "name": "Character Editor",
+      "steamId": "1874644848",
+      "version": "1.7.1"
     },
     {
       "author": "avilmask",
@@ -168,6 +186,18 @@
       "author": "Ludeon Studios",
       "name": "Core",
       "steamId": null,
+      "version": null
+    },
+    {
+      "author": "SirVan,  RedMattis,  Alite ect",
+      "name": "Dark Ages : Beasts and Monsters",
+      "steamId": "3472275628",
+      "version": null
+    },
+    {
+      "author": "Garwel",
+      "name": "Destroy Item",
+      "steamId": "2423311270",
       "version": null
     },
     {
@@ -204,7 +234,7 @@
       "author": "astryl",
       "name": "Facial Animation Performance Patch",
       "steamId": "3790129900",
-      "version": null
+      "version": "1.0.0"
     },
     {
       "author": "Stoneman",
@@ -231,10 +261,16 @@
       "version": null
     },
     {
+      "author": "Karma",
+      "name": "Hana Association Equipment",
+      "steamId": "3858856098",
+      "version": null
+    },
+    {
       "author": "Andreas Pardeike",
       "name": "Harmony",
       "steamId": "2009463077",
-      "version": "3.0.4.0"
+      "version": "3.0.5.0"
     },
     {
       "author": "Smuffle,  OMGSplat",
@@ -273,6 +309,12 @@
       "version": null
     },
     {
+      "author": "Zaf",
+      "name": "Inject Genes",
+      "steamId": "2918091446",
+      "version": null
+    },
+    {
       "author": "Keshash",
       "name": "Injury Texture Variety",
       "steamId": "3561610873",
@@ -289,6 +331,12 @@
       "name": "JecsLite - A RimWorld of Magic",
       "steamId": "3312959701",
       "version": "1.0.6"
+    },
+    {
+      "author": "Kure",
+      "name": "Kure's Rimworld of Magic Class Expansion Pack",
+      "steamId": "2236103336",
+      "version": null
     },
     {
       "author": "Fan",
@@ -369,6 +417,12 @@
       "version": null
     },
     {
+      "author": "Lockdown/Keeper",
+      "name": "Melee Hunting",
+      "steamId": "1506420506",
+      "version": null
+    },
+    {
       "author": "Andromeda",
       "name": "Milky Way",
       "steamId": "3773448562",
@@ -414,7 +468,7 @@
       "author": "Veterano",
       "name": "Mythic Ages: Megafauna Bestiary",
       "steamId": "3537788184",
-      "version": "1.1.7"
+      "version": "1.1.8"
     },
     {
       "author": "Sovereign, Elseud, DetVisor, Visandar, Alite",
@@ -537,9 +591,45 @@
       "version": null
     },
     {
+      "author": "Maux",
+      "name": "Rimpsyche - Personality Core",
+      "steamId": "3535112473",
+      "version": "1.1.2"
+    },
+    {
+      "author": "Maux",
+      "name": "Rimpsyche - Relationship",
+      "steamId": "3859726065",
+      "version": "1.0.0"
+    },
+    {
+      "author": "rooki1",
+      "name": "Rimsenal Faction Pack - Spacer",
+      "steamId": "3086137468",
+      "version": null
+    },
+    {
+      "author": "Bonible, Nuff",
+      "name": "Rimsenal Factions (Continued)",
+      "steamId": "3530301107",
+      "version": null
+    },
+    {
+      "author": "CeroForGrill",
+      "name": "Rimsenal Xenotype Pack - Dioktri",
+      "steamId": "3823256718",
+      "version": null
+    },
+    {
       "author": "CeroForGrill",
       "name": "Rimsenal Xenotype Pack - Harana",
       "steamId": "3228637524",
+      "version": null
+    },
+    {
+      "author": "rooki1",
+      "name": "Rimsenal: Murder diversified",
+      "steamId": "725947920",
       "version": null
     },
     {
@@ -561,6 +651,12 @@
       "version": null
     },
     {
+      "author": "Shapto",
+      "name": "Shin and Mang",
+      "steamId": "3814211118",
+      "version": null
+    },
+    {
       "author": "Raccoon Cuddler",
       "name": "Show Hair Under Stuff",
       "steamId": "3255379190",
@@ -570,7 +666,13 @@
       "author": "Mlie",
       "name": "Show Me Your Hands",
       "steamId": "2475965842",
-      "version": "1.7.3"
+      "version": "1.7.5"
+    },
+    {
+      "author": "pb3n,  Taranchuk",
+      "name": "Simple Warrants",
+      "steamId": "2676828755",
+      "version": null
     },
     {
       "author": "ray1203",
@@ -603,9 +705,27 @@
       "version": null
     },
     {
+      "author": "MudkipGamerMGI",
+      "name": "The Index",
+      "steamId": "3819448356",
+      "version": null
+    },
+    {
+      "author": "MudkipGamergMGI",
+      "name": "The Middle",
+      "steamId": "3823851409",
+      "version": null
+    },
+    {
       "author": "Goji",
       "name": "The Sims Traits",
       "steamId": "3604588393",
+      "version": null
+    },
+    {
+      "author": "NeoNyx",
+      "name": "The Thumb Outfits",
+      "steamId": "3811927272",
       "version": null
     },
     {
@@ -828,6 +948,12 @@
       "author": "YAYO,  Soky",
       "name": "Yayo Animation 1.7 + Tick Fix",
       "steamId": "3821140192",
+      "version": null
+    },
+    {
+      "author": "rimoon工坊",
+      "name": "食指 · 双蛇杖与指令终端 | Caduceus",
+      "steamId": null,
       "version": null
     }
   ]

@@ -1,10 +1,10 @@
 {
-  "total": 3,
+  "total": 19,
   "viewers": [
     {
       "username": "adorable_centurion",
-      "karma": 100.01,
-      "coins": 11341,
+      "karma": 267.0,
+      "coins": 5715,
       "isBanned": false,
       "platformIds": {
         "twitch": "1530784847"
@@ -12,8 +12,8 @@
     },
     {
       "username": "raygreya",
-      "karma": 100.0,
-      "coins": 11026,
+      "karma": 265.48,
+      "coins": 8649,
       "isBanned": false,
       "platformIds": {
         "twitch": "1014608050"
@@ -21,11 +21,155 @@
     },
     {
       "username": "soluyr",
-      "karma": 100.0,
-      "coins": 1400,
+      "karma": 240.1,
+      "coins": 10063164,
       "isBanned": false,
       "platformIds": {
         "twitch": "215534817"
+      }
+    },
+    {
+      "username": "jolly_skedaddler",
+      "karma": 222.0,
+      "coins": 16995,
+      "isBanned": false,
+      "platformIds": {
+        "twitch": "1527322170"
+      }
+    },
+    {
+      "username": "rinagreya",
+      "karma": 222.0,
+      "coins": 20201,
+      "isBanned": false,
+      "platformIds": {
+        "twitch": "1530793072"
+      }
+    },
+    {
+      "username": "anright",
+      "karma": 264.93,
+      "coins": 36790,
+      "isBanned": false,
+      "platformIds": {
+        "twitch": "1518123725"
+      }
+    },
+    {
+      "username": "novus1024",
+      "karma": 267.0,
+      "coins": 6365,
+      "isBanned": false,
+      "platformIds": {
+        "twitch": "744525836"
+      }
+    },
+    {
+      "username": "tomboy_enjoyer",
+      "karma": 250.5,
+      "coins": 36336,
+      "isBanned": false,
+      "platformIds": {
+        "twitch": "666632410"
+      }
+    },
+    {
+      "username": "shinythegayest21",
+      "karma": 222.0,
+      "coins": 29505,
+      "isBanned": false,
+      "platformIds": {
+        "twitch": "1399733508"
+      }
+    },
+    {
+      "username": "topgraph5st9",
+      "karma": 222.0,
+      "coins": 17370,
+      "isBanned": false,
+      "platformIds": {
+        "twitch": "1616059095"
+      }
+    },
+    {
+      "username": "herra_k1984",
+      "karma": 132.8,
+      "coins": 17872,
+      "isBanned": false,
+      "platformIds": {
+        "twitch": "1090841356"
+      }
+    },
+    {
+      "username": "ihateheadonism",
+      "karma": 100.0,
+      "coins": 3800,
+      "isBanned": false,
+      "platformIds": {
+        "twitch": "1618969926"
+      }
+    },
+    {
+      "username": "jeisbhs",
+      "karma": 100.0,
+      "coins": 4800,
+      "isBanned": false,
+      "platformIds": {
+        "twitch": "1618977619"
+      }
+    },
+    {
+      "username": "eticormio",
+      "karma": 100.0,
+      "coins": 3900,
+      "isBanned": false,
+      "platformIds": {
+        "twitch": "1502200180"
+      }
+    },
+    {
+      "username": "jimbobpmoon",
+      "karma": 100.0,
+      "coins": 2800,
+      "isBanned": false,
+      "platformIds": {
+        "twitch": "1439311629"
+      }
+    },
+    {
+      "username": "depriveduntruthusdxhjggj2",
+      "karma": 100.0,
+      "coins": 2200,
+      "isBanned": false,
+      "platformIds": {
+        "twitch": "1617102625"
+      }
+    },
+    {
+      "username": "guestfromacertainplace",
+      "karma": 267.0,
+      "coins": 1869,
+      "isBanned": false,
+      "platformIds": {
+        "twitch": "1516056117"
+      }
+    },
+    {
+      "username": "clockfunctions",
+      "karma": 49.5,
+      "coins": 496,
+      "isBanned": false,
+      "platformIds": {
+        "twitch": "870602236"
+      }
+    },
+    {
+      "username": "justaser",
+      "karma": 2.0,
+      "coins": 1508,
+      "isBanned": false,
+      "platformIds": {
+        "twitch": "1307872174"
       }
     }
   ]

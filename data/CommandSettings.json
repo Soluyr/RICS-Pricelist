@@ -797,11 +797,11 @@
     "DefaultLootBoxSize": 1,
     "MinLootBoxSize": 1,
     "MaxLootBoxSize": 10,
-    "CustomData": "{\"defaultMilitaryAidWager\":\"300\",\"minMilitaryAidWager\":\"50\",\"maxMilitaryAidWager\":\"1500\"}"
+    "CustomData": "{\"defaultMilitaryAidWager\":\"5000\",\"minMilitaryAidWager\":\"5000\",\"maxMilitaryAidWager\":\"15000\"}"
   },
   "raid": {
     "Enabled": true,
-    "CooldownSeconds": 0,
+    "CooldownSeconds": 10000,
     "Cost": 0,
     "SupportsCost": false,
     "PermissionLevel": "everyone",
@@ -817,7 +817,7 @@
     "DefaultLootBoxSize": 1,
     "MinLootBoxSize": 1,
     "MaxLootBoxSize": 10,
-    "CustomData": "{\"defaultRaidWager\":\"500\",\"minRaidWager\":\"100\",\"maxRaidWager\":\"2500\"}"
+    "CustomData": "{\"defaultRaidWager\":\"5000\",\"minRaidWager\":\"5000\",\"maxRaidWager\":\"50000\"}"
   },
   "raidinfo": {
     "Enabled": true,
@@ -1237,7 +1237,7 @@
     "DefaultLootBoxSize": 1,
     "MinLootBoxSize": 1,
     "MaxLootBoxSize": 10,
-    "CustomData": "{\"minPassionWager\":\"500\",\"maxPassionWager\":\"1000\",\"passionWagerBonusPer100\":\"1.0\",\"maxPassionWagerBonus\":\"30.0\",\"basePassionSuccessChance\":\"15.0\",\"maxPassionSuccessChance\":\"60.0\",\"criticalSuccessRatio\":\"0.2\",\"maxCriticalSuccessChance\":\"5.0\",\"criticalFailBaseChance\":\"10.0\",\"criticalFailReductionFactor\":\"0.1\",\"minCriticalFailChance\":\"2.0\",\"critSuccessUpgradeVsNewChance\":\"0.5\",\"critFailLoseVsWrongChance\":\"0.6\",\"targetedCritFailAffectTargetChance\":\"0.7\"}"
+    "CustomData": "{\"minPassionWager\":\"100\",\"maxPassionWager\":\"1000\",\"passionWagerBonusPer100\":\"1.0\",\"maxPassionWagerBonus\":\"30.0\",\"basePassionSuccessChance\":\"15.0\",\"maxPassionSuccessChance\":\"60.0\",\"criticalSuccessRatio\":\"0\",\"maxCriticalSuccessChance\":\"0\",\"criticalFailBaseChance\":\"10.0\",\"criticalFailReductionFactor\":\"0.1\",\"minCriticalFailChance\":\"2.0\",\"critSuccessUpgradeVsNewChance\":\"0.5\",\"critFailLoseVsWrongChance\":\"0.6\",\"targetedCritFailAffectTargetChance\":\"0.7\"}"
   },
   "races": {
     "Enabled": true,
